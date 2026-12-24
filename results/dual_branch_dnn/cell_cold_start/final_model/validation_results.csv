@@ -1,0 +1,2 @@
+Experiment,Model,Use_Cell_ID,Use_Drug_ID,Cell_ID_Dropout,Input_Features,Parameters,Random_Seed,Learning_Rate,Batch_Size,Dropout,Loss_Function,Huber_Delta,Max_Epochs,Patience,Scheduler,Best_Epoch,Total_Epochs,Training_Time_Seconds,Training_Time_Minutes,Val_Loss,Val_MAE,Val_MSE,Val_RMSE,Val_R2
+cold_exp03,Cell ID Dropout,True,True,0.3,17,185695,42,0.001,1024,0.05,Huber,1.0,200,10,False,35,45,211.45082259178162,3.5241803765296935,0.6027538997677381,0.9870628118515015,1.7332788705825806,1.3165404933318916,0.7664361000061035

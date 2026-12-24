@@ -1,0 +1,30 @@
+{
+    "train": {
+        "rows": 193022,
+        "cell_lines": 775,
+        "drugs": 295
+    },
+    "validation": {
+        "rows": 24372,
+        "cell_lines": 97,
+        "drugs": 295
+    },
+    "test": {
+        "rows": 24642,
+        "cell_lines": 97,
+        "drugs": 295
+    },
+    "_config": {
+        "split": "unseen_cell (cold start, group split by cell_line_name)",
+        "seed": 42,
+        "ratios": [
+            0.8,
+            0.1,
+            0.1
+        ],
+        "rng": "numpy default_rng(42).shuffle over sorted unique cell_line_name",
+        "source": "concat of GDSC_Final_Dataset train/validation/test (242,036 rows)",
+        "note": "splits depend only on cell lines and seed; drug-dropout (dd=0 / dd=0.3) is a model setting and does not change the split",
+        "code": "gdsc/src/data_splits.py: split_unseen_cell / _entity_split"
+    }
+}

@@ -6,3 +6,5 @@ scikit-learn
 openpyxl
 jupyter
 ipykernel
+torch
+joblib

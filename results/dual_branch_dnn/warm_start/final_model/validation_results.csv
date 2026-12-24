@@ -1,0 +1,2 @@
+Experiment,Model,Input_Features,Parameters,Cell_ID_Embedding_Dim,Drug_ID_Embedding_Dim,Random_Seed,Learning_Rate,Batch_Size,Dropout,Loss_Function,Huber_Delta,Scheduler,Best_Epoch,Total_Epochs,Training_Time_Seconds,Val_Loss,Val_MAE,Val_MSE,Val_RMSE,Val_R2
+exp14,Dual-Branch DNN With ID,17,210535,128,128,42,0.001,1024,0.05,Huber,1.0,False,112,122,576.9504089355469,0.3522286156002289,0.6976847648620605,0.9015855193138123,0.9495185723901415,0.8812804222106934

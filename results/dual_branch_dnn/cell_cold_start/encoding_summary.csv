@@ -1,0 +1,12 @@
+Feature,Train_Categories,Embedding_Size,Train_Unknown,Val_Unknown,Test_Unknown
+tcga_desc,32,33,0,0,179
+cancer_type,32,33,0,0,0
+tissue_descriptor_1,19,20,0,0,0
+tissue_descriptor_2,55,56,0,0,0
+msi,3,4,0,0,0
+screen_medium,2,3,0,0,0
+growth_properties,3,4,0,0,0
+cosmic_id,775,776,0,24372,24642
+putative_target,185,186,0,0,0
+pathway_name,24,25,0,0,0
+drug_id,295,296,0,0,0

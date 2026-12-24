@@ -1,0 +1,71 @@
+{
+    "model_name": "Dual-Branch DNN With ID",
+    "experiment": "exp14",
+    "task": "LN_IC50 Regression",
+    "split_strategy": "Warm-start",
+    "input_features": 17,
+    "parameters": 210535,
+    "model_size_mib": 0.8208217620849609,
+    "dataset": {
+        "name": "GDSC",
+        "total_samples": 242036,
+        "training_samples": 169425,
+        "validation_samples": 36306,
+        "test_samples": 36305
+    },
+    "hyperparameters": {
+        "learning_rate": 0.001,
+        "batch_size": 1024,
+        "dropout": 0.05,
+        "cell_id_dim": 128,
+        "drug_id_dim": 128,
+        "loss_function": "Huber",
+        "huber_delta": 1.0,
+        "use_scheduler": false,
+        "max_epochs": 200,
+        "patience": 10,
+        "seed": 42
+    },
+    "training": {
+        "best_epoch": 112,
+        "total_epochs": 122,
+        "training_time_seconds": 576.9504089355469
+    },
+    "training_metrics": {
+        "MAE": 0.6020829677581787,
+        "MSE": 0.6668063402175903,
+        "RMSE": 0.8165821086808052,
+        "R2": 0.9126808643341064
+    },
+    "validation_metrics": {
+        "MAE": 0.6976847648620605,
+        "MSE": 0.9015855193138123,
+        "RMSE": 0.9495185723901415,
+        "R2": 0.8812804222106934
+    },
+    "test_metrics": {
+        "MAE": 0.7034860849380493,
+        "MSE": 0.9240723252296448,
+        "RMSE": 0.9612868069570313,
+        "R2": 0.8789679408073425
+    },
+    "generalization": {
+        "test_validation_rmse_gap": 0.011768234566889801,
+        "relative_rmse_gap_pct": 1.2393896137562255
+    },
+    "residual_statistics": {
+        "mean": 0.007129950448870659,
+        "median": 0.049384117126464844,
+        "std": 0.9612603783607483,
+        "min": -9.692464828491211,
+        "max": 7.42435359954834
+    },
+    "absolute_error_statistics": {
+        "within_0.25_pct": 24.462195289904972,
+        "within_0.5_pct": 46.57485194876739,
+        "within_1.0_pct": 77.24555846302162,
+        "within_2.0_pct": 95.79947665610797,
+        "above_2.0_pct": 4.2005233438920255
+    },
+    "test_evaluation_time_seconds": 1.5651624202728271
+}

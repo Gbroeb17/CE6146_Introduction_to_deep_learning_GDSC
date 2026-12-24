@@ -1,0 +1,4 @@
+Dataset,Samples,Features,Cell_Lines,Drugs,Missing_Values,Infinite_Values,Duplicate_Pairs
+Training,193022,20,775,295,0,0,0
+Validation,24372,20,97,295,0,0,0
+Test,24642,20,97,295,0,0,0
