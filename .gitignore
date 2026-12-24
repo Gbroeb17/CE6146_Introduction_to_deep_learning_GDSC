@@ -26,3 +26,12 @@ venv/
 data/raw/
 data/processed/
 data/splits/**/*.csv
+
+
+
+# Dual-Branch DNN final checkpoints
+!results/dual_branch_dnn/warm_start/final_model/best_model.pt
+!results/dual_branch_dnn/cell_cold_start/final_model/best_model.pt
+
+# Local experiment outputs
+runs/dual_branch_dnn/

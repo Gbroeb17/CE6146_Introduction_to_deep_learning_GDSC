@@ -1,0 +1,13 @@
+{
+    "learning_rate": 0.001,
+    "batch_size": 1024,
+    "dropout": 0.05,
+    "cell_id_dim": 128,
+    "drug_id_dim": 128,
+    "loss_function": "Huber",
+    "huber_delta": 1.0,
+    "use_scheduler": false,
+    "max_epochs": 200,
+    "patience": 10,
+    "seed": 42
+}

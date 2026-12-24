@@ -1,0 +1,2 @@
+Experiment,Model,Scenario,Parameters,Cell_ID_Dropout,Test_Samples,Unseen_Cell_Lines,Test_Loss,Test_MAE,Test_MSE,Test_RMSE,Test_R2,Evaluation_Time_Seconds
+cold_exp03,Dual-Branch DNN with Cell ID Dropout,Cell Cold-start,185695,0.3,24642,97,0.6160090422825751,0.9982461333274841,1.8409578800201416,1.3568190299447238,0.7614807486534119,0.9327232837677002

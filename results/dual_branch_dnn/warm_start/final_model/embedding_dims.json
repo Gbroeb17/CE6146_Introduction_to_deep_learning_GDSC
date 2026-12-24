@@ -1,0 +1,13 @@
+{
+    "tcga_desc": 8,
+    "cancer_type": 8,
+    "tissue_descriptor_1": 4,
+    "tissue_descriptor_2": 8,
+    "msi": 2,
+    "screen_medium": 2,
+    "growth_properties": 2,
+    "cosmic_id": 128,
+    "putative_target": 16,
+    "pathway_name": 8,
+    "drug_id": 128
+}
