@@ -1,0 +1,28 @@
+# 原始資料集
+data/raw/*
+
+# 前處理後的資料集
+data/processed/*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+data/raw/
+data/processed/
+data/splits/**/*.csv

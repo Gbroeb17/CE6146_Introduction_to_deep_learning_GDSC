@@ -1,0 +1,117 @@
+Original shape: (242036, 19)
+
+Standardized column names:
+['dataset', 'nlme_result_id', 'nlme_curve_id', 'cosmic_id', 'cell_line_name', 'sanger_model_id', 'tcga_desc', 'drug_id', 'drug_name', 'putative_target', 'pathway_name', 'company_id', 'webrelease', 'min_conc', 'max_conc', 'ln_ic50', 'auc', 'rmse', 'z_score']
+
+Removed constant columns:
+['dataset', 'nlme_result_id', 'webrelease']
+
+tcga_desc missing count: 1067
+
+putative_target missing count: 27872
+
+Log concentration features created.
+
+IC50 Range Status:
+
+Columns excluded from model inputs:
+- ln_ic50
+- auc
+- rmse
+- z_score
+- nlme_curve_id
+- ic50_range_status
+- ic50_outside_range
+
+======================================================================
+Cleaning Results
+======================================================================
+
+Final dataset shape: (242036, 24)
+
+Drug response dataset cleaning completed!
+
+                    Count
+ic50_range_status        
+Above              173805
+Within              67491
+Below                 740
+
+                            Metric   Count
+0                 Original records  242036
+1                  Cleaned records  242036
+2                 Original columns      19
+3                  Cleaned columns      24
+4                  Removed records       0
+5                  Duplicated rows       0
+6       Duplicated cell-drug pairs       0
+7                Unique cell lines     969
+8                  Unique drug IDs     295
+9               Remaining NaN TCGA       0
+10           Remaining NaN targets       0
+11            Unknown TCGA records    1067
+12          Unknown target records   27872
+13   IC50 below experimental range     740
+14  IC50 within experimental range   67491
+15   IC50 above experimental range  173805
+
+   nlme_curve_id  cosmic_id cell_line_name sanger_model_id     tcga_desc  \
+0       15946310     683667         PFSK-1       SIDM01132            MB   
+1       15946548     684052           A673       SIDM00848  UNCLASSIFIED   
+2       15946830     684057            ES5       SIDM00263  UNCLASSIFIED   
+3       15947087     684059            ES7       SIDM00269  UNCLASSIFIED   
+4       15947369     684062          EW-11       SIDM00203  UNCLASSIFIED   
+5       15947651     684072        SK-ES-1       SIDM01111  UNCLASSIFIED   
+6       15947932     687448       COLO-829       SIDM00909          SKCM   
+7       15948212     687452           5637       SIDM00807          BLCA   
+8       15948491     687455            RT4       SIDM01085          BLCA   
+9       15948772     687457          SW780       SIDM01160          BLCA   
+
+   drug_id     drug_name putative_target     pathway_name  company_id  \
+0     1003  Camptothecin            TOP1  DNA replication        1046   
+1     1003  Camptothecin            TOP1  DNA replication        1046   
+2     1003  Camptothecin            TOP1  DNA replication        1046   
+3     1003  Camptothecin            TOP1  DNA replication        1046   
+4     1003  Camptothecin            TOP1  DNA replication        1046   
+5     1003  Camptothecin            TOP1  DNA replication        1046   
+6     1003  Camptothecin            TOP1  DNA replication        1046   
+7     1003  Camptothecin            TOP1  DNA replication        1046   
+8     1003  Camptothecin            TOP1  DNA replication        1046   
+9     1003  Camptothecin            TOP1  DNA replication        1046   
+
+   min_conc  max_conc   ln_ic50       auc      rmse   z_score tcga_desc_raw  \
+0    0.0001       0.1 -1.463887  0.930220  0.089052  0.433123            MB   
+1    0.0001       0.1 -4.869455  0.614970  0.111351 -1.421100  UNCLASSIFIED   
+2    0.0001       0.1 -3.360586  0.791072  0.142855 -0.599569  UNCLASSIFIED   
+3    0.0001       0.1 -5.044940  0.592660  0.135539 -1.516647  UNCLASSIFIED   
+4    0.0001       0.1 -3.741991  0.734047  0.128059 -0.807232  UNCLASSIFIED   
+5    0.0001       0.1 -5.142961  0.582439  0.137581 -1.570016  UNCLASSIFIED   
+6    0.0001       0.1 -1.235034  0.867348  0.093470  0.557727          SKCM   
+7    0.0001       0.1 -2.632632  0.834067  0.076169 -0.203221          BLCA   
+8    0.0001       0.1 -2.963191  0.821438  0.094466 -0.383200          BLCA   
+9    0.0001       0.1 -1.449138  0.905050  0.074109  0.441154          BLCA   
+
+  putative_target_raw  tcga_missing  target_missing  ln_min_conc  ln_max_conc  \
+0                TOP1             0               0     -9.21034    -2.302585   
+1                TOP1             0               0     -9.21034    -2.302585   
+2                TOP1             0               0     -9.21034    -2.302585   
+3                TOP1             0               0     -9.21034    -2.302585   
+4                TOP1             0               0     -9.21034    -2.302585   
+5                TOP1             0               0     -9.21034    -2.302585   
+6                TOP1             0               0     -9.21034    -2.302585   
+7                TOP1             0               0     -9.21034    -2.302585   
+8                TOP1             0               0     -9.21034    -2.302585   
+9                TOP1             0               0     -9.21034    -2.302585   
+
+  ic50_range_status  ic50_outside_range  
+0             Above                   1  
+1            Within                   0  
+2            Within                   0  
+3            Within                   0  
+4            Within                   0  
+5            Within                   0  
+6             Above                   1  
+7            Within                   0  
+8            Within                   0  
+9             Above                   1  
+

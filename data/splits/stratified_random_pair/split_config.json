@@ -1,0 +1,69 @@
+{
+    "split_method": "Stratified Random Pair Split",
+    "prediction_setting": "warm_start",
+    "source_dataset": "gdsc_model_ready.csv",
+    "random_seed": 42,
+    "number_of_attempts": 1,
+    "stratification": {
+        "target_column": "ln_ic50",
+        "method": "quantile_binning",
+        "number_of_bins": 10,
+        "bin_edges": [
+            -8.747724,
+            -0.939411,
+            0.958376,
+            1.9249310000000006,
+            2.632252,
+            3.236731,
+            3.8120700000000016,
+            4.402347000000001,
+            5.017904,
+            5.731408,
+            13.820189
+        ]
+    },
+    "split_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "dataset_sizes": {
+        "total": 242036,
+        "train": 169425,
+        "validation": 36306,
+        "test": 36305
+    },
+    "coverage": {
+        "unique_cell_lines": 969,
+        "unique_drugs": 295,
+        "training_cell_coverage": 1.0,
+        "training_drug_coverage": 1.0
+    },
+    "pair_statistics": {
+        "possible_pairs": 285855,
+        "observed_pairs": 242036,
+        "unobserved_pairs": 43819
+    },
+    "feature_columns": [
+        "cosmic_id",
+        "cell_line_name",
+        "drug_id",
+        "drug_name",
+        "tcga_desc",
+        "cancer_type",
+        "tissue_descriptor_1",
+        "tissue_descriptor_2",
+        "msi",
+        "screen_medium",
+        "growth_properties",
+        "putative_target",
+        "pathway_name",
+        "tcga_missing",
+        "cancer_type_missing",
+        "msi_missing",
+        "target_missing",
+        "ln_min_conc",
+        "ln_max_conc"
+    ],
+    "target_column": "ln_ic50"
+}

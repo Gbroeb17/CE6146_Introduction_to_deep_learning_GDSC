@@ -1,0 +1,10 @@
+Feature,Before Missing,After Missing,Recovered,Newly Missing,Recovery Rate (%)
+GDSC Tissue descriptor 1,9366,0,9366,0,100.0
+GDSC Tissue descriptor 2,9366,0,9366,0,100.0
+Cancer Type (matching TCGA label),51446,43512,7934,0,15.421995879174279
+Microsatellite instability Status (MSI),12353,2987,9366,0,75.81963895410021
+Screen Medium,9366,0,9366,0,100.0
+Growth Properties,9366,0,9366,0,100.0
+CNA,9366,0,9366,0,100.0
+Gene Expression,9366,0,9366,0,100.0
+Methylation,9366,0,9366,0,100.0

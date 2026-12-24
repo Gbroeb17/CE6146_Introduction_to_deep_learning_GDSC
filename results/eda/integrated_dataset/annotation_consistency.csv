@@ -1,0 +1,10 @@
+Feature,Both Available,Inconsistent Values
+GDSC Tissue descriptor 1,232669,0
+GDSC Tissue descriptor 2,232669,0
+Cancer Type (matching TCGA label),190589,0
+Microsatellite instability Status (MSI),229682,0
+Screen Medium,232669,0
+Growth Properties,232669,0
+CNA,232669,0
+Gene Expression,232669,0
+Methylation,232669,0

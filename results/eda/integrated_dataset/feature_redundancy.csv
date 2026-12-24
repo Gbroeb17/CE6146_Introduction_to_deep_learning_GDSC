@@ -1,0 +1,8 @@
+Feature 1,Feature 2,Matching Records,Different Records,Match Rate (%),Both Available,Available Match Rate (%)
+cell_line_name,annotation_cell_name,234200,7836,96.76246508783817,242036,96.76246508783817
+drug_name,annotation_drug_name,242036,0,100.0,242036,100.0
+putative_target,annotation_target,242036,0,100.0,242036,100.0
+pathway_name,annotation_target_pathway,242036,0,100.0,242036,100.0
+target_missing,annotation_target_missing,242036,0,100.0,242036,100.0
+putative_target_raw,annotation_target_raw,242036,0,100.0,214881,100.0
+tcga_desc,cancer_type,182561,59475,75.42720917549455,198523,91.95962180704502
