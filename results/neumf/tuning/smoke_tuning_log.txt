@@ -1,0 +1,22 @@
+dataset: 242036 rows, 969 cell lines, 295 drugs
+split: 169425/36306/36305 (Stratified Random Pair Split, warm_start)
+
+--- exp01 (stage 1) : baseline ---
+    cfg: {"lr": 0.001, "batch_size": 1024, "gmf_dim": 32, "mlp_dim": 64, "dropout": 0.2, "loss": "huber", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 2, "patience": 10}
+    epoch   0  train 0.8569  val RMSE 1.1582  lr 1.00e-03  *
+    epoch   1  train 0.5231  val RMSE 1.1178  lr 1.00e-03  *
+    best epoch 1 / 2 run   VAL RMSE 1.1178 MAE 0.8177 R2 0.8355   TEST RMSE 1.1332 MAE 0.8263 R2 0.8318   [8.3s]
+
+--- exp09 (stage 3) : loss = MSE ---
+    cfg: {"lr": 0.001, "batch_size": 1024, "gmf_dim": 32, "mlp_dim": 64, "dropout": 0.2, "loss": "mse", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 2, "patience": 10}
+    epoch   0  train 2.8917  val RMSE 1.1511  lr 1.00e-03  *
+    epoch   1  train 1.4455  val RMSE 1.1093  lr 1.00e-03  *
+    best epoch 1 / 2 run   VAL RMSE 1.1093 MAE 0.8206 R2 0.8380   TEST RMSE 1.1235 MAE 0.8296 R2 0.8347   [6.0s]
+
+--- exp10 (stage 3) : no LR scheduler ---
+    cfg: {"lr": 0.001, "batch_size": 1024, "gmf_dim": 32, "mlp_dim": 64, "dropout": 0.2, "loss": "huber", "weight_decay": 1e-05, "scheduler": false, "max_epochs": 2, "patience": 10}
+    epoch   0  train 0.8569  val RMSE 1.1582  lr 1.00e-03  *
+    epoch   1  train 0.5231  val RMSE 1.1178  lr 1.00e-03  *
+    best epoch 1 / 2 run   VAL RMSE 1.1178 MAE 0.8177 R2 0.8355   TEST RMSE 1.1332 MAE 0.8263 R2 0.8318   [6.1s]
+
+smoke test finished

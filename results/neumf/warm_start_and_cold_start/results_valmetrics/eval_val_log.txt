@@ -1,0 +1,53 @@
+dataset: 242036 rows, 969 cell lines, 295 drugs
+
+=== split: given_random ===
+  rows train/val/test: 169425/36306/36305
+  [given_random] epoch   0  train 0.8569  val RMSE 1.1582  val MAE 0.8482  val R2 0.8233  lr 1.00e-03  *
+  [given_random] epoch   1  train 0.5231  val RMSE 1.1178  val MAE 0.8177  val R2 0.8355  lr 1.00e-03  *
+  [given_random] epoch   2  train 0.4926  val RMSE 1.0803  val MAE 0.7878  val R2 0.8463  lr 1.00e-03  *
+  [given_random] epoch   3  train 0.4613  val RMSE 1.0481  val MAE 0.7648  val R2 0.8554  lr 1.00e-03  *
+  [given_random] epoch   4  train 0.4309  val RMSE 1.0201  val MAE 0.7426  val R2 0.8630  lr 1.00e-03  *
+  [given_random] epoch   5  train 0.4066  val RMSE 0.9934  val MAE 0.7271  val R2 0.8700  lr 1.00e-03  *
+  [given_random] epoch   6  train 0.3860  val RMSE 0.9759  val MAE 0.7110  val R2 0.8746  lr 1.00e-03  *
+  [given_random] epoch   7  train 0.3687  val RMSE 0.9618  val MAE 0.7019  val R2 0.8782  lr 1.00e-03  *
+  [given_random] epoch   8  train 0.3519  val RMSE 0.9506  val MAE 0.6968  val R2 0.8810  lr 1.00e-03  *
+  [given_random] epoch   9  train 0.3374  val RMSE 0.9396  val MAE 0.6888  val R2 0.8837  lr 1.00e-03  *
+  [given_random] epoch  10  train 0.3231  val RMSE 0.9333  val MAE 0.6845  val R2 0.8853  lr 1.00e-03  *
+  [given_random] epoch  11  train 0.3109  val RMSE 0.9209  val MAE 0.6723  val R2 0.8883  lr 1.00e-03  *
+  [given_random] epoch  12  train 0.2990  val RMSE 0.9171  val MAE 0.6707  val R2 0.8892  lr 1.00e-03  *
+  [given_random] epoch  13  train 0.2886  val RMSE 0.9074  val MAE 0.6623  val R2 0.8916  lr 1.00e-03  *
+  [given_random] epoch  14  train 0.2775  val RMSE 0.9064  val MAE 0.6642  val R2 0.8918  lr 1.00e-03  *
+  [given_random] epoch  15  train 0.2692  val RMSE 0.8974  val MAE 0.6566  val R2 0.8940  lr 1.00e-03  *
+  [given_random] epoch  16  train 0.2588  val RMSE 0.8967  val MAE 0.6552  val R2 0.8941  lr 1.00e-03  *
+  [given_random] epoch  17  train 0.2495  val RMSE 0.8940  val MAE 0.6546  val R2 0.8947  lr 1.00e-03  *
+  [given_random] epoch  18  train 0.2429  val RMSE 0.8892  val MAE 0.6518  val R2 0.8959  lr 1.00e-03  *
+  [given_random] epoch  19  train 0.2353  val RMSE 0.8877  val MAE 0.6494  val R2 0.8962  lr 1.00e-03  *
+  [given_random] epoch  20  train 0.2282  val RMSE 0.8851  val MAE 0.6489  val R2 0.8968  lr 1.00e-03  *
+  [given_random] epoch  24  train 0.2082  val RMSE 0.8850  val MAE 0.6511  val R2 0.8969  lr 1.00e-03  *
+  [given_random] epoch  25  train 0.2045  val RMSE 0.8882  val MAE 0.6567  val R2 0.8961  lr 1.00e-03
+  [given_random] epoch  30  train 0.1873  val RMSE 0.8918  val MAE 0.6579  val R2 0.8953  lr 5.00e-04
+  [given_random] early stop at epoch 34 (best epoch 24, val RMSE 0.8850)
+
+  --- given_random: best epoch 24 (recorded 24), epochs run 35 (recorded 35) ---
+  VAL   MAE 0.6511  RMSE 0.8850  R2 0.8969   (recorded val RMSE 0.885)
+  TEST  MAE 0.6559  RMSE 0.8922  R2 0.8957
+  TEST recorded  MAE 0.6559  RMSE 0.8922  R2 0.8957
+  TEST delta (rerun - recorded): {'MAE': -3.4e-05, 'RMSE': -5e-06, 'R2': 4.1e-05}
+  [153s]
+
+=== split: unseen_cell ===
+  rows train/val/test: 193022/24372/24642
+  [unseen_cell] epoch   0  train 0.8112  val RMSE 1.4626  val MAE 1.1143  val R2 0.7117  lr 1.00e-03  *
+  [unseen_cell] epoch   1  train 0.5144  val RMSE 1.4595  val MAE 1.1127  val R2 0.7130  lr 1.00e-03  *
+  [unseen_cell] epoch   5  train 0.3956  val RMSE 1.4767  val MAE 1.1395  val R2 0.7062  lr 1.00e-03
+  [unseen_cell] epoch  10  train 0.3205  val RMSE 1.5104  val MAE 1.1669  val R2 0.6926  lr 5.00e-04
+  [unseen_cell] early stop at epoch 11 (best epoch 1, val RMSE 1.4595)
+
+  --- unseen_cell: best epoch 1 (recorded 1), epochs run 12 (recorded 12) ---
+  VAL   MAE 1.1127  RMSE 1.4595  R2 0.7130   (recorded val RMSE 1.4595)
+  TEST  MAE 1.0178  RMSE 1.3869  R2 0.7508
+  TEST recorded  MAE 1.0178  RMSE 1.3869  R2 0.7508
+  TEST delta (rerun - recorded): {'MAE': -8e-06, 'RMSE': -3.5e-05, 'R2': 0.0}
+  [68s]
+
+wrote C:\Users\User\Desktop\DEEPLEARNING\gdsc\results_valmetrics\val_metrics.json

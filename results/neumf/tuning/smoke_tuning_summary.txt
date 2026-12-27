@@ -1,0 +1,24 @@
+NeuMF hyperparameter tuning - warm start split (given_random), seed 42
+Selection metric: validation RMSE at best epoch
+
+   exp stage  changed                             valRMSE  valMAE   valR2  testRMSE  testMAE  testR2 bestEp epochs    secs
+ exp01     1  baseline                             1.1178  0.8177  0.8355    1.1332   0.8263  0.8318      1      2     8.3
+ exp09     3  loss = MSE                           1.1093  0.8206  0.8380    1.1235   0.8296  0.8347      1      2     6.0
+ exp10     3  no LR scheduler                      1.1178  0.8177  0.8355    1.1332   0.8263  0.8318      1      2     6.1
+
+best so far: exp09 (loss = MSE) val RMSE 1.1093
+improvement over exp01 (1.1178): 0.76%
+
+best config:
+{
+  "lr": 0.001,
+  "batch_size": 1024,
+  "gmf_dim": 32,
+  "mlp_dim": 64,
+  "dropout": 0.2,
+  "loss": "mse",
+  "weight_decay": 1e-05,
+  "scheduler": true,
+  "max_epochs": 2,
+  "patience": 10
+}

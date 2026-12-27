@@ -1,0 +1,425 @@
+{
+  "given_random": {
+    "metrics": {
+      "global_mean": {
+        "test": {
+          "RMSE": 2.763139568421389,
+          "MAE": 2.098030726356599,
+          "R2": -3.145013716121525e-07,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 2.763408519977433,
+          "MAE": 2.097565728959072,
+          "R2": 2.220446049250313e-16,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "per_drug_mean": {
+        "test": {
+          "RMSE": 1.4676690619188257,
+          "MAE": 1.1074909777503033,
+          "R2": 0.7178690238168517,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 1.4684639057552829,
+          "MAE": 1.110124591458813,
+          "R2": 0.7176184173797225,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "additive_cell_drug": {
+        "test": {
+          "RMSE": 1.1749669593898182,
+          "MAE": 0.8712362293179824,
+          "R2": 0.8191802764405423,
+          "Pearson_per_drug": 0.6374591498264587,
+          "Spearman_per_drug": 0.6265758748849252,
+          "n_drugs_scored": 295
+        },
+        "train_in_sample": {
+          "RMSE": 1.1625479956672264,
+          "MAE": 0.8644244955423511,
+          "R2": 0.823016981046546,
+          "Pearson_per_drug": 0.6477228372390988,
+          "Spearman_per_drug": 0.6371543596692932,
+          "n_drugs_scored": 295
+        }
+      },
+      "NeuMF_v2": {
+        "test": {
+          "RMSE": 0.9377628739046888,
+          "MAE": 0.6973881889786465,
+          "R2": 0.8848190748558171,
+          "Pearson_per_drug": 0.7843403158796717,
+          "Spearman_per_drug": 0.7714333522598051,
+          "n_drugs_scored": 295
+        },
+        "train_in_sample": {
+          "RMSE": 0.7055759078883898,
+          "MAE": 0.5257540265398714,
+          "R2": 0.9348075500856929,
+          "Pearson_per_drug": 0.8794339018644995,
+          "Spearman_per_drug": 0.8737041736913697,
+          "n_drugs_scored": 295
+        },
+        "best_epoch": 67,
+        "epochs_run": 78,
+        "train_seconds": 514.4,
+        "cold_start_imputed": {
+          "cell": [
+            0,
+            0
+          ],
+          "drug": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "sizes": {
+      "train": 169425,
+      "val": 36306,
+      "test": 36305
+    }
+  },
+  "unseen_cell": {
+    "metrics": {
+      "global_mean": {
+        "test": {
+          "RMSE": 2.7809633608796545,
+          "MAE": 2.1277974751661444,
+          "R2": -0.0020055396225819866,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 2.764071662460164,
+          "MAE": 2.099641464485969,
+          "R2": -2.4424906541753444e-15,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "per_drug_mean": {
+        "test": {
+          "RMSE": 1.5227330705573707,
+          "MAE": 1.132364910240896,
+          "R2": 0.6995811716695295,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 1.4627887058592235,
+          "MAE": 1.1060552822115446,
+          "R2": 0.7199312842674723,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "additive_cell_drug": {
+        "test": {
+          "RMSE": 1.5242383743167502,
+          "MAE": 1.1334103567573492,
+          "R2": 0.6989869176625234,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 1.1660746841182728,
+          "MAE": 0.8647978509013291,
+          "R2": 0.8220269937433475,
+          "Pearson_per_drug": 0.6419324115254089,
+          "Spearman_per_drug": 0.6349861822489367,
+          "n_drugs_scored": 295
+        }
+      },
+      "NeuMF_v2": {
+        "test": {
+          "RMSE": 1.3738423227044871,
+          "MAE": 1.0177100698226003,
+          "R2": 0.7554580501608712,
+          "Pearson_per_drug": 0.45053116629787127,
+          "Spearman_per_drug": 0.42446691464643427,
+          "n_drugs_scored": 295
+        },
+        "train_in_sample": {
+          "RMSE": 1.0347479907651258,
+          "MAE": 0.7594512020707752,
+          "R2": 0.8598572657711226,
+          "Pearson_per_drug": 0.7280438855877972,
+          "Spearman_per_drug": 0.7239072478509849,
+          "n_drugs_scored": 295
+        },
+        "best_epoch": 8,
+        "epochs_run": 19,
+        "train_seconds": 133.3,
+        "cold_start_imputed": {
+          "cell": [
+            193,
+            1
+          ],
+          "drug": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "sizes": {
+      "train": 193022,
+      "val": 24372,
+      "test": 24642
+    }
+  },
+  "unseen_drug": {
+    "metrics": {
+      "global_mean": {
+        "test": {
+          "RMSE": 2.4333427086837878,
+          "MAE": 1.9982010388454874,
+          "R2": -0.08638233976423715,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 2.8418318781922642,
+          "MAE": 2.155978386056233,
+          "R2": -1.1102230246251565e-15,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "per_drug_mean": {
+        "test": {
+          "RMSE": 2.4333427086837878,
+          "MAE": 1.9982010388454874,
+          "R2": -0.08638233976423715,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 1.4667442973966869,
+          "MAE": 1.1088522340628402,
+          "R2": 0.7336135970863445,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "additive_cell_drug": {
+        "test": {
+          "RMSE": 2.2638392570545856,
+          "MAE": 1.8737416227127897,
+          "R2": 0.05969810106540774,
+          "Pearson_per_drug": 0.6658368589043538,
+          "Spearman_per_drug": 0.6562210149545941,
+          "n_drugs_scored": 29
+        },
+        "train_in_sample": {
+          "RMSE": 1.1729063465046723,
+          "MAE": 0.870844105505889,
+          "R2": 0.8296547965950574,
+          "Pearson_per_drug": 0.6400383312465051,
+          "Spearman_per_drug": 0.6294219437791153,
+          "n_drugs_scored": 236
+        }
+      },
+      "NeuMF_v2": {
+        "test": {
+          "RMSE": 2.3373761775281854,
+          "MAE": 1.8888091554877537,
+          "R2": -0.002382247472598964,
+          "Pearson_per_drug": 0.6467852827449534,
+          "Spearman_per_drug": 0.6429867827191709,
+          "n_drugs_scored": 29
+        },
+        "train_in_sample": {
+          "RMSE": 1.233620750995058,
+          "MAE": 0.9080205954535215,
+          "R2": 0.811562831858852,
+          "Pearson_per_drug": 0.6404778222697832,
+          "Spearman_per_drug": 0.6312630349067226,
+          "n_drugs_scored": 236
+        },
+        "best_epoch": 0,
+        "epochs_run": 11,
+        "train_seconds": 74.7,
+        "cold_start_imputed": {
+          "cell": [
+            0,
+            0
+          ],
+          "drug": [
+            0,
+            59
+          ]
+        }
+      }
+    },
+    "sizes": {
+      "train": 191187,
+      "val": 26002,
+      "test": 24847
+    }
+  },
+  "_config": {
+    "drug_dropout": 0.3,
+    "min_target_drugs": 2,
+    "drug_features": {
+      "n_drugs": 295,
+      "n_features": 124,
+      "n_target_tokens": 97,
+      "n_pathways": 24,
+      "drugs_target_unknown": 39,
+      "drugs_target_rare_only": 74,
+      "drugs_pathway_unknown": 0,
+      "drugs_with_any_target_token": 182,
+      "mean_targets_per_drug": 1.0474575757980347
+    },
+    "feature_names": [
+      "target::ABL",
+      "target::AKT1",
+      "target::AKT2",
+      "target::AKT3",
+      "target::ANTI-OXIDANT PROTEINS",
+      "target::ANTIMETABOLITE",
+      "target::ATR",
+      "target::AURKA",
+      "target::AURKB",
+      "target::AURKC",
+      "target::BAZ2A",
+      "target::BAZ2B",
+      "target::BCL-W",
+      "target::BCL-XL",
+      "target::BCL2",
+      "target::BFL1",
+      "target::BRAF",
+      "target::BRD2",
+      "target::BRD3",
+      "target::BRD4",
+      "target::BRD9",
+      "target::BRPF1",
+      "target::BRPF2",
+      "target::BRPF3",
+      "target::CDK1",
+      "target::CDK2",
+      "target::CDK4",
+      "target::CDK6",
+      "target::CDK9",
+      "target::CHEK1",
+      "target::CHEK2",
+      "target::DNA ALKYLATING AGENT",
+      "target::DOT1L",
+      "target::DSDNA BREAK INDUCTION",
+      "target::EGFR",
+      "target::EP300",
+      "target::ERBB2",
+      "target::ERK1",
+      "target::ERK2",
+      "target::ESR",
+      "target::ESR1",
+      "target::EZH2",
+      "target::FGFR1",
+      "target::FGFR2",
+      "target::FGFR3",
+      "target::FLT3",
+      "target::FLT4",
+      "target::GSK3A",
+      "target::GSK3B",
+      "target::HDAC1",
+      "target::HDAC3",
+      "target::HDAC8",
+      "target::HSP90",
+      "target::IGF1R",
+      "target::IR",
+      "target::JAK1",
+      "target::JAK2",
+      "target::JAK3",
+      "target::KIT",
+      "target::MCL1",
+      "target::MDM2",
+      "target::MEK1",
+      "target::MEK2",
+      "target::MET",
+      "target::METABOLISM",
+      "target::MICROTUBULE DESTABILISER",
+      "target::MICROTUBULE STABILISER",
+      "target::MTORC1",
+      "target::MTORC2",
+      "target::MUTANT RAS",
+      "target::NTRK1",
+      "target::NTRK2",
+      "target::NTRK3",
+      "target::PARP1",
+      "target::PARP2",
+      "target::PDGFR",
+      "target::PI3K (BETA SPARING)",
+      "target::PI3K (CLASS 1)",
+      "target::PI3KALPHA",
+      "target::PI3KBETA",
+      "target::PI3KGAMMA",
+      "target::PIM1",
+      "target::PIM3",
+      "target::PLK1",
+      "target::PORCN",
+      "target::PPM1D",
+      "target::PROTEASOME",
+      "target::RNA POLYMERASE",
+      "target::ROCK2",
+      "target::SRC",
+      "target::SYK",
+      "target::TNKS1",
+      "target::TNKS2",
+      "target::TOP1",
+      "target::VEGFR",
+      "target::WEE1",
+      "target::XIAP",
+      "target::__TARGET_UNKNOWN__",
+      "target::__TARGET_RARE__",
+      "pathway::ABL signaling",
+      "pathway::Apoptosis regulation",
+      "pathway::Cell cycle",
+      "pathway::Chromatin histone acetylation",
+      "pathway::Chromatin histone methylation",
+      "pathway::Chromatin other",
+      "pathway::Cytoskeleton",
+      "pathway::DNA replication",
+      "pathway::EGFR signaling",
+      "pathway::ERK MAPK signaling",
+      "pathway::Genome integrity",
+      "pathway::Hormone-related",
+      "pathway::IGF1R signaling",
+      "pathway::JNK and p38 signaling",
+      "pathway::Metabolism",
+      "pathway::Mitosis",
+      "pathway::Other",
+      "pathway::Other, kinases",
+      "pathway::PI3K/MTOR signaling",
+      "pathway::Protein stability and degradation",
+      "pathway::RTK signaling",
+      "pathway::Unclassified",
+      "pathway::WNT signaling",
+      "pathway::p53 pathway",
+      "pathway::__PATHWAY_UNKNOWN__"
+    ]
+  }
+}

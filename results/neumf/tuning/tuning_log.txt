@@ -1,0 +1,394 @@
+dataset: 242036 rows, 969 cell lines, 295 drugs
+split: 169425/36306/36305 (Stratified Random Pair Split, warm_start)
+
+==================== STAGE 1: learning rate / batch size ===========
+
+--- exp01 (stage 1) : baseline (lr 1e-3, batch 1024) ---
+    cfg: {"lr": 0.001, "batch_size": 1024, "gmf_dim": 32, "mlp_dim": 64, "dropout": 0.2, "loss": "huber", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 200, "patience": 10}
+    epoch   0  train 0.8569  val RMSE 1.1582  lr 1.00e-03  *
+    epoch   1  train 0.5231  val RMSE 1.1178  lr 1.00e-03  *
+    epoch   2  train 0.4926  val RMSE 1.0803  lr 1.00e-03  *
+    epoch   3  train 0.4613  val RMSE 1.0481  lr 1.00e-03  *
+    epoch   4  train 0.4309  val RMSE 1.0201  lr 1.00e-03  *
+    epoch   5  train 0.4066  val RMSE 0.9934  lr 1.00e-03  *
+    epoch   6  train 0.3860  val RMSE 0.9759  lr 1.00e-03  *
+    epoch   7  train 0.3687  val RMSE 0.9618  lr 1.00e-03  *
+    epoch   8  train 0.3519  val RMSE 0.9506  lr 1.00e-03  *
+    epoch   9  train 0.3374  val RMSE 0.9396  lr 1.00e-03  *
+    epoch  10  train 0.3231  val RMSE 0.9333  lr 1.00e-03  *
+    epoch  11  train 0.3109  val RMSE 0.9209  lr 1.00e-03  *
+    epoch  12  train 0.2990  val RMSE 0.9171  lr 1.00e-03  *
+    epoch  13  train 0.2886  val RMSE 0.9074  lr 1.00e-03  *
+    epoch  14  train 0.2775  val RMSE 0.9064  lr 1.00e-03  *
+    epoch  15  train 0.2692  val RMSE 0.8974  lr 1.00e-03  *
+    epoch  16  train 0.2588  val RMSE 0.8967  lr 1.00e-03  *
+    epoch  17  train 0.2495  val RMSE 0.8940  lr 1.00e-03  *
+    epoch  18  train 0.2429  val RMSE 0.8892  lr 1.00e-03  *
+    epoch  19  train 0.2353  val RMSE 0.8877  lr 1.00e-03  *
+    epoch  20  train 0.2282  val RMSE 0.8851  lr 1.00e-03  *
+    epoch  24  train 0.2082  val RMSE 0.8850  lr 1.00e-03  *
+    epoch  30  train 0.1873  val RMSE 0.8918  lr 5.00e-04
+    best epoch 24 / 35 run   VAL RMSE 0.8850 MAE 0.6511 R2 0.8969   TEST RMSE 0.8922 MAE 0.6559 R2 0.8957   [123.2s]
+
+--- exp02 (stage 1) : lr 5e-4 ---
+    cfg: {"lr": 0.0005, "batch_size": 1024, "gmf_dim": 32, "mlp_dim": 64, "dropout": 0.2, "loss": "huber", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 200, "patience": 10}
+    epoch   0  train 1.0709  val RMSE 1.2405  lr 5.00e-04  *
+    epoch   1  train 0.5398  val RMSE 1.1327  lr 5.00e-04  *
+    epoch   2  train 0.5102  val RMSE 1.1109  lr 5.00e-04  *
+    epoch   3  train 0.4909  val RMSE 1.0894  lr 5.00e-04  *
+    epoch   4  train 0.4723  val RMSE 1.0701  lr 5.00e-04  *
+    epoch   5  train 0.4556  val RMSE 1.0489  lr 5.00e-04  *
+    epoch   6  train 0.4397  val RMSE 1.0324  lr 5.00e-04  *
+    epoch   7  train 0.4272  val RMSE 1.0176  lr 5.00e-04  *
+    epoch   8  train 0.4151  val RMSE 1.0033  lr 5.00e-04  *
+    epoch   9  train 0.4032  val RMSE 0.9981  lr 5.00e-04  *
+    epoch  10  train 0.3927  val RMSE 0.9846  lr 5.00e-04  *
+    epoch  11  train 0.3831  val RMSE 0.9759  lr 5.00e-04  *
+    epoch  12  train 0.3725  val RMSE 0.9701  lr 5.00e-04  *
+    epoch  13  train 0.3641  val RMSE 0.9594  lr 5.00e-04  *
+    epoch  14  train 0.3543  val RMSE 0.9531  lr 5.00e-04  *
+    epoch  15  train 0.3470  val RMSE 0.9443  lr 5.00e-04  *
+    epoch  16  train 0.3372  val RMSE 0.9395  lr 5.00e-04  *
+    epoch  17  train 0.3290  val RMSE 0.9366  lr 5.00e-04  *
+    epoch  18  train 0.3237  val RMSE 0.9288  lr 5.00e-04  *
+    epoch  19  train 0.3158  val RMSE 0.9272  lr 5.00e-04  *
+    epoch  20  train 0.3080  val RMSE 0.9203  lr 5.00e-04  *
+    epoch  21  train 0.3031  val RMSE 0.9185  lr 5.00e-04  *
+    epoch  22  train 0.2972  val RMSE 0.9181  lr 5.00e-04  *
+    epoch  23  train 0.2908  val RMSE 0.9148  lr 5.00e-04  *
+    epoch  24  train 0.2857  val RMSE 0.9095  lr 5.00e-04  *
+    epoch  25  train 0.2804  val RMSE 0.9070  lr 5.00e-04  *
+    epoch  26  train 0.2745  val RMSE 0.9036  lr 5.00e-04  *
+    epoch  27  train 0.2694  val RMSE 0.9020  lr 5.00e-04  *
+    epoch  28  train 0.2654  val RMSE 0.9002  lr 5.00e-04  *
+    epoch  29  train 0.2608  val RMSE 0.8978  lr 5.00e-04  *
+    epoch  30  train 0.2554  val RMSE 0.8971  lr 5.00e-04  *
+    epoch  31  train 0.2513  val RMSE 0.8960  lr 5.00e-04  *
+    epoch  32  train 0.2474  val RMSE 0.8918  lr 5.00e-04  *
+    epoch  34  train 0.2391  val RMSE 0.8894  lr 5.00e-04  *
+    epoch  35  train 0.2357  val RMSE 0.8884  lr 5.00e-04  *
+    epoch  37  train 0.2283  val RMSE 0.8869  lr 5.00e-04  *
+    epoch  39  train 0.2209  val RMSE 0.8868  lr 5.00e-04  *
+    epoch  40  train 0.2191  val RMSE 0.8854  lr 5.00e-04  *
+    epoch  41  train 0.2156  val RMSE 0.8840  lr 5.00e-04  *
+    epoch  42  train 0.2132  val RMSE 0.8834  lr 5.00e-04  *
+    epoch  45  train 0.2053  val RMSE 0.8821  lr 5.00e-04  *
+    epoch  47  train 0.1998  val RMSE 0.8819  lr 5.00e-04  *
+    epoch  50  train 0.1934  val RMSE 0.8844  lr 5.00e-04
+    epoch  52  train 0.1893  val RMSE 0.8813  lr 5.00e-04  *
+    epoch  60  train 0.1712  val RMSE 0.8834  lr 2.50e-04
+    best epoch 52 / 63 run   VAL RMSE 0.8813 MAE 0.6462 R2 0.8977   TEST RMSE 0.8894 MAE 0.6511 R2 0.8964   [310.4s]
+
+--- exp03 (stage 1) : lr 2e-3 ---
+    cfg: {"lr": 0.002, "batch_size": 1024, "gmf_dim": 32, "mlp_dim": 64, "dropout": 0.2, "loss": "huber", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 200, "patience": 10}
+    epoch   0  train 0.7370  val RMSE 1.1495  lr 2.00e-03  *
+    epoch   1  train 0.5030  val RMSE 1.0732  lr 2.00e-03  *
+    epoch   2  train 0.4439  val RMSE 1.0167  lr 2.00e-03  *
+    epoch   3  train 0.4020  val RMSE 0.9819  lr 2.00e-03  *
+    epoch   4  train 0.3652  val RMSE 0.9547  lr 2.00e-03  *
+    epoch   5  train 0.3356  val RMSE 0.9287  lr 2.00e-03  *
+    epoch   6  train 0.3106  val RMSE 0.9166  lr 2.00e-03  *
+    epoch   7  train 0.2913  val RMSE 0.9085  lr 2.00e-03  *
+    epoch   8  train 0.2735  val RMSE 0.9051  lr 2.00e-03  *
+    epoch   9  train 0.2583  val RMSE 0.8996  lr 2.00e-03  *
+    epoch  10  train 0.2457  val RMSE 0.8909  lr 2.00e-03  *
+    epoch  11  train 0.2346  val RMSE 0.8904  lr 2.00e-03  *
+    epoch  13  train 0.2182  val RMSE 0.8877  lr 2.00e-03  *
+    epoch  20  train 0.1783  val RMSE 0.8978  lr 1.00e-03
+    best epoch 13 / 24 run   VAL RMSE 0.8877 MAE 0.6531 R2 0.8962   TEST RMSE 0.8959 MAE 0.6586 R2 0.8949   [113.6s]
+
+--- exp04 (stage 1) : batch 512 ---
+    cfg: {"lr": 0.001, "batch_size": 512, "gmf_dim": 32, "mlp_dim": 64, "dropout": 0.2, "loss": "huber", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 200, "patience": 10}
+    epoch   0  train 0.7234  val RMSE 1.1470  lr 1.00e-03  *
+    epoch   1  train 0.5083  val RMSE 1.0824  lr 1.00e-03  *
+    epoch   2  train 0.4578  val RMSE 1.0265  lr 1.00e-03  *
+    epoch   3  train 0.4204  val RMSE 1.0003  lr 1.00e-03  *
+    epoch   4  train 0.3934  val RMSE 0.9772  lr 1.00e-03  *
+    epoch   5  train 0.3692  val RMSE 0.9536  lr 1.00e-03  *
+    epoch   6  train 0.3477  val RMSE 0.9378  lr 1.00e-03  *
+    epoch   7  train 0.3288  val RMSE 0.9298  lr 1.00e-03  *
+    epoch   8  train 0.3115  val RMSE 0.9138  lr 1.00e-03  *
+    epoch   9  train 0.2953  val RMSE 0.9107  lr 1.00e-03  *
+    epoch  10  train 0.2804  val RMSE 0.9001  lr 1.00e-03  *
+    epoch  11  train 0.2673  val RMSE 0.8931  lr 1.00e-03  *
+    epoch  12  train 0.2561  val RMSE 0.8924  lr 1.00e-03  *
+    epoch  13  train 0.2470  val RMSE 0.8849  lr 1.00e-03  *
+    epoch  17  train 0.2145  val RMSE 0.8838  lr 1.00e-03  *
+    epoch  20  train 0.1997  val RMSE 0.8866  lr 1.00e-03
+    best epoch 17 / 28 run   VAL RMSE 0.8838 MAE 0.6489 R2 0.8971   TEST RMSE 0.8944 MAE 0.6550 R2 0.8952   [134.9s]
+
+>>> stage 1 best: exp02 (lr 5e-4) val RMSE 0.8813
+
+==================== STAGE 2: embedding capacity ===================
+
+--- exp05 (stage 2) : GMF 16 / MLP 32 ---
+    cfg: {"lr": 0.0005, "batch_size": 1024, "gmf_dim": 16, "mlp_dim": 32, "dropout": 0.2, "loss": "huber", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 200, "patience": 10}
+    epoch   0  train 0.9830  val RMSE 1.1797  lr 5.00e-04  *
+    epoch   1  train 0.5411  val RMSE 1.1402  lr 5.00e-04  *
+    epoch   2  train 0.5190  val RMSE 1.1199  lr 5.00e-04  *
+    epoch   3  train 0.5008  val RMSE 1.1001  lr 5.00e-04  *
+    epoch   4  train 0.4854  val RMSE 1.0845  lr 5.00e-04  *
+    epoch   5  train 0.4708  val RMSE 1.0660  lr 5.00e-04  *
+    epoch   6  train 0.4575  val RMSE 1.0525  lr 5.00e-04  *
+    epoch   7  train 0.4467  val RMSE 1.0413  lr 5.00e-04  *
+    epoch   8  train 0.4347  val RMSE 1.0253  lr 5.00e-04  *
+    epoch   9  train 0.4247  val RMSE 1.0181  lr 5.00e-04  *
+    epoch  10  train 0.4132  val RMSE 1.0034  lr 5.00e-04  *
+    epoch  11  train 0.4032  val RMSE 0.9951  lr 5.00e-04  *
+    epoch  12  train 0.3933  val RMSE 0.9861  lr 5.00e-04  *
+    epoch  13  train 0.3845  val RMSE 0.9798  lr 5.00e-04  *
+    epoch  14  train 0.3771  val RMSE 0.9714  lr 5.00e-04  *
+    epoch  15  train 0.3692  val RMSE 0.9667  lr 5.00e-04  *
+    epoch  16  train 0.3620  val RMSE 0.9597  lr 5.00e-04  *
+    epoch  17  train 0.3560  val RMSE 0.9577  lr 5.00e-04  *
+    epoch  18  train 0.3503  val RMSE 0.9513  lr 5.00e-04  *
+    epoch  19  train 0.3437  val RMSE 0.9508  lr 5.00e-04  *
+    epoch  20  train 0.3387  val RMSE 0.9472  lr 5.00e-04  *
+    epoch  21  train 0.3366  val RMSE 0.9403  lr 5.00e-04  *
+    epoch  23  train 0.3229  val RMSE 0.9402  lr 5.00e-04  *
+    epoch  24  train 0.3181  val RMSE 0.9353  lr 5.00e-04  *
+    epoch  25  train 0.3149  val RMSE 0.9326  lr 5.00e-04  *
+    epoch  26  train 0.3117  val RMSE 0.9315  lr 5.00e-04  *
+    epoch  27  train 0.3065  val RMSE 0.9287  lr 5.00e-04  *
+    epoch  28  train 0.3034  val RMSE 0.9273  lr 5.00e-04  *
+    epoch  29  train 0.2995  val RMSE 0.9240  lr 5.00e-04  *
+    epoch  30  train 0.2959  val RMSE 0.9253  lr 5.00e-04
+    epoch  31  train 0.2927  val RMSE 0.9239  lr 5.00e-04  *
+    epoch  32  train 0.2881  val RMSE 0.9203  lr 5.00e-04  *
+    epoch  34  train 0.2834  val RMSE 0.9184  lr 5.00e-04  *
+    epoch  35  train 0.2798  val RMSE 0.9172  lr 5.00e-04  *
+    epoch  36  train 0.2776  val RMSE 0.9169  lr 5.00e-04  *
+    epoch  39  train 0.2688  val RMSE 0.9161  lr 5.00e-04  *
+    epoch  40  train 0.2671  val RMSE 0.9156  lr 5.00e-04  *
+    epoch  42  train 0.2620  val RMSE 0.9118  lr 5.00e-04  *
+    epoch  50  train 0.2427  val RMSE 0.9118  lr 2.50e-04  *
+    epoch  51  train 0.2415  val RMSE 0.9116  lr 2.50e-04  *
+    epoch  54  train 0.2384  val RMSE 0.9109  lr 2.50e-04  *
+    epoch  56  train 0.2366  val RMSE 0.9105  lr 2.50e-04  *
+    epoch  60  train 0.2345  val RMSE 0.9110  lr 2.50e-04
+    epoch  62  train 0.2332  val RMSE 0.9097  lr 2.50e-04  *
+    epoch  67  train 0.2294  val RMSE 0.9096  lr 2.50e-04  *
+    epoch  70  train 0.2284  val RMSE 0.9102  lr 2.50e-04
+    epoch  77  train 0.2225  val RMSE 0.9095  lr 1.25e-04  *
+    epoch  80  train 0.2220  val RMSE 0.9111  lr 1.25e-04
+    epoch  81  train 0.2206  val RMSE 0.9092  lr 1.25e-04  *
+    epoch  90  train 0.2176  val RMSE 0.9100  lr 6.25e-05
+    best epoch 81 / 92 run   VAL RMSE 0.9092 MAE 0.6732 R2 0.8911   TEST RMSE 0.9153 MAE 0.6775 R2 0.8903   [409.8s]
+
+--- exp06 (stage 2) : GMF 64 / MLP 128 ---
+    cfg: {"lr": 0.0005, "batch_size": 1024, "gmf_dim": 64, "mlp_dim": 128, "dropout": 0.2, "loss": "huber", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 200, "patience": 10}
+    epoch   0  train 1.0892  val RMSE 1.2379  lr 5.00e-04  *
+    epoch   1  train 0.5354  val RMSE 1.1322  lr 5.00e-04  *
+    epoch   2  train 0.5086  val RMSE 1.1083  lr 5.00e-04  *
+    epoch   3  train 0.4880  val RMSE 1.0855  lr 5.00e-04  *
+    epoch   4  train 0.4692  val RMSE 1.0666  lr 5.00e-04  *
+    epoch   5  train 0.4510  val RMSE 1.0420  lr 5.00e-04  *
+    epoch   6  train 0.4307  val RMSE 1.0199  lr 5.00e-04  *
+    epoch   7  train 0.4131  val RMSE 1.0049  lr 5.00e-04  *
+    epoch   8  train 0.3989  val RMSE 0.9838  lr 5.00e-04  *
+    epoch   9  train 0.3852  val RMSE 0.9792  lr 5.00e-04  *
+    epoch  10  train 0.3729  val RMSE 0.9676  lr 5.00e-04  *
+    epoch  11  train 0.3629  val RMSE 0.9576  lr 5.00e-04  *
+    epoch  12  train 0.3519  val RMSE 0.9493  lr 5.00e-04  *
+    epoch  13  train 0.3409  val RMSE 0.9397  lr 5.00e-04  *
+    epoch  14  train 0.3312  val RMSE 0.9352  lr 5.00e-04  *
+    epoch  15  train 0.3238  val RMSE 0.9297  lr 5.00e-04  *
+    epoch  16  train 0.3151  val RMSE 0.9217  lr 5.00e-04  *
+    epoch  17  train 0.3074  val RMSE 0.9188  lr 5.00e-04  *
+    epoch  18  train 0.2985  val RMSE 0.9112  lr 5.00e-04  *
+    epoch  19  train 0.2899  val RMSE 0.9083  lr 5.00e-04  *
+    epoch  20  train 0.2843  val RMSE 0.9042  lr 5.00e-04  *
+    epoch  21  train 0.2774  val RMSE 0.8994  lr 5.00e-04  *
+    epoch  23  train 0.2639  val RMSE 0.8959  lr 5.00e-04  *
+    epoch  24  train 0.2569  val RMSE 0.8922  lr 5.00e-04  *
+    epoch  25  train 0.2512  val RMSE 0.8871  lr 5.00e-04  *
+    epoch  26  train 0.2447  val RMSE 0.8856  lr 5.00e-04  *
+    epoch  27  train 0.2392  val RMSE 0.8817  lr 5.00e-04  *
+    epoch  29  train 0.2279  val RMSE 0.8779  lr 5.00e-04  *
+    epoch  30  train 0.2220  val RMSE 0.8776  lr 5.00e-04  *
+    epoch  31  train 0.2177  val RMSE 0.8766  lr 5.00e-04  *
+    epoch  32  train 0.2127  val RMSE 0.8723  lr 5.00e-04  *
+    epoch  34  train 0.2034  val RMSE 0.8705  lr 5.00e-04  *
+    epoch  35  train 0.1997  val RMSE 0.8697  lr 5.00e-04  *
+    epoch  36  train 0.1960  val RMSE 0.8675  lr 5.00e-04  *
+    epoch  40  train 0.1800  val RMSE 0.8672  lr 5.00e-04  *
+    epoch  42  train 0.1734  val RMSE 0.8667  lr 5.00e-04  *
+    epoch  50  train 0.1447  val RMSE 0.8691  lr 2.50e-04
+    best epoch 42 / 53 run   VAL RMSE 0.8667 MAE 0.6359 R2 0.9011   TEST RMSE 0.8787 MAE 0.6440 R2 0.8989   [264.7s]
+
+>>> stage 2 best: exp06 (GMF 64 / MLP 128) val RMSE 0.8667
+
+==================== STAGE 3: regularisation / loss ================
+
+--- exp07 (stage 3) : dropout 0.1 ---
+    cfg: {"lr": 0.0005, "batch_size": 1024, "gmf_dim": 64, "mlp_dim": 128, "dropout": 0.1, "loss": "huber", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 200, "patience": 10}
+    epoch   0  train 1.0667  val RMSE 1.2272  lr 5.00e-04  *
+    epoch   1  train 0.5056  val RMSE 1.1243  lr 5.00e-04  *
+    epoch   2  train 0.4757  val RMSE 1.0906  lr 5.00e-04  *
+    epoch   3  train 0.4521  val RMSE 1.0655  lr 5.00e-04  *
+    epoch   4  train 0.4292  val RMSE 1.0397  lr 5.00e-04  *
+    epoch   5  train 0.4077  val RMSE 1.0076  lr 5.00e-04  *
+    epoch   6  train 0.3880  val RMSE 0.9914  lr 5.00e-04  *
+    epoch   7  train 0.3703  val RMSE 0.9755  lr 5.00e-04  *
+    epoch   8  train 0.3566  val RMSE 0.9559  lr 5.00e-04  *
+    epoch   9  train 0.3436  val RMSE 0.9522  lr 5.00e-04  *
+    epoch  10  train 0.3313  val RMSE 0.9420  lr 5.00e-04  *
+    epoch  11  train 0.3209  val RMSE 0.9364  lr 5.00e-04  *
+    epoch  12  train 0.3103  val RMSE 0.9283  lr 5.00e-04  *
+    epoch  13  train 0.3017  val RMSE 0.9193  lr 5.00e-04  *
+    epoch  14  train 0.2928  val RMSE 0.9133  lr 5.00e-04  *
+    epoch  15  train 0.2845  val RMSE 0.9071  lr 5.00e-04  *
+    epoch  16  train 0.2764  val RMSE 0.9025  lr 5.00e-04  *
+    epoch  17  train 0.2691  val RMSE 0.9024  lr 5.00e-04  *
+    epoch  18  train 0.2617  val RMSE 0.8977  lr 5.00e-04  *
+    epoch  19  train 0.2543  val RMSE 0.8937  lr 5.00e-04  *
+    epoch  20  train 0.2476  val RMSE 0.8895  lr 5.00e-04  *
+    epoch  21  train 0.2423  val RMSE 0.8877  lr 5.00e-04  *
+    epoch  23  train 0.2290  val RMSE 0.8871  lr 5.00e-04  *
+    epoch  24  train 0.2239  val RMSE 0.8839  lr 5.00e-04  *
+    epoch  25  train 0.2190  val RMSE 0.8803  lr 5.00e-04  *
+    epoch  26  train 0.2136  val RMSE 0.8779  lr 5.00e-04  *
+    epoch  28  train 0.2035  val RMSE 0.8767  lr 5.00e-04  *
+    epoch  30  train 0.1946  val RMSE 0.8762  lr 5.00e-04  *
+    epoch  33  train 0.1831  val RMSE 0.8753  lr 5.00e-04  *
+    epoch  40  train 0.1524  val RMSE 0.8754  lr 2.50e-04
+    epoch  42  train 0.1481  val RMSE 0.8750  lr 2.50e-04  *
+    epoch  50  train 0.1330  val RMSE 0.8801  lr 1.25e-04
+    best epoch 42 / 53 run   VAL RMSE 0.8750 MAE 0.6436 R2 0.8992   TEST RMSE 0.8843 MAE 0.6497 R2 0.8976   [267.5s]
+
+--- exp08 (stage 3) : dropout 0.3 ---
+    cfg: {"lr": 0.0005, "batch_size": 1024, "gmf_dim": 64, "mlp_dim": 128, "dropout": 0.3, "loss": "huber", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 200, "patience": 10}
+    epoch   0  train 1.1183  val RMSE 1.2527  lr 5.00e-04  *
+    epoch   1  train 0.5678  val RMSE 1.1428  lr 5.00e-04  *
+    epoch   2  train 0.5402  val RMSE 1.1233  lr 5.00e-04  *
+    epoch   3  train 0.5206  val RMSE 1.1016  lr 5.00e-04  *
+    epoch   4  train 0.4996  val RMSE 1.0805  lr 5.00e-04  *
+    epoch   5  train 0.4818  val RMSE 1.0620  lr 5.00e-04  *
+    epoch   6  train 0.4616  val RMSE 1.0408  lr 5.00e-04  *
+    epoch   7  train 0.4452  val RMSE 1.0265  lr 5.00e-04  *
+    epoch   8  train 0.4298  val RMSE 1.0117  lr 5.00e-04  *
+    epoch   9  train 0.4162  val RMSE 1.0048  lr 5.00e-04  *
+    epoch  10  train 0.4016  val RMSE 0.9902  lr 5.00e-04  *
+    epoch  11  train 0.3894  val RMSE 0.9794  lr 5.00e-04  *
+    epoch  12  train 0.3773  val RMSE 0.9721  lr 5.00e-04  *
+    epoch  13  train 0.3650  val RMSE 0.9621  lr 5.00e-04  *
+    epoch  14  train 0.3549  val RMSE 0.9576  lr 5.00e-04  *
+    epoch  15  train 0.3456  val RMSE 0.9509  lr 5.00e-04  *
+    epoch  16  train 0.3364  val RMSE 0.9430  lr 5.00e-04  *
+    epoch  17  train 0.3264  val RMSE 0.9399  lr 5.00e-04  *
+    epoch  18  train 0.3181  val RMSE 0.9317  lr 5.00e-04  *
+    epoch  19  train 0.3093  val RMSE 0.9297  lr 5.00e-04  *
+    epoch  20  train 0.3024  val RMSE 0.9246  lr 5.00e-04  *
+    epoch  21  train 0.2952  val RMSE 0.9193  lr 5.00e-04  *
+    epoch  22  train 0.2882  val RMSE 0.9162  lr 5.00e-04  *
+    epoch  23  train 0.2813  val RMSE 0.9111  lr 5.00e-04  *
+    epoch  24  train 0.2742  val RMSE 0.9086  lr 5.00e-04  *
+    epoch  25  train 0.2692  val RMSE 0.9039  lr 5.00e-04  *
+    epoch  26  train 0.2625  val RMSE 0.9021  lr 5.00e-04  *
+    epoch  27  train 0.2574  val RMSE 0.8969  lr 5.00e-04  *
+    epoch  29  train 0.2480  val RMSE 0.8928  lr 5.00e-04  *
+    epoch  30  train 0.2413  val RMSE 0.8915  lr 5.00e-04  *
+    epoch  31  train 0.2371  val RMSE 0.8898  lr 5.00e-04  *
+    epoch  32  train 0.2322  val RMSE 0.8841  lr 5.00e-04  *
+    epoch  34  train 0.2237  val RMSE 0.8820  lr 5.00e-04  *
+    epoch  35  train 0.2203  val RMSE 0.8790  lr 5.00e-04  *
+    epoch  36  train 0.2156  val RMSE 0.8774  lr 5.00e-04  *
+    epoch  37  train 0.2110  val RMSE 0.8760  lr 5.00e-04  *
+    epoch  38  train 0.2077  val RMSE 0.8758  lr 5.00e-04  *
+    epoch  40  train 0.2004  val RMSE 0.8736  lr 5.00e-04  *
+    epoch  41  train 0.1968  val RMSE 0.8726  lr 5.00e-04  *
+    epoch  42  train 0.1931  val RMSE 0.8711  lr 5.00e-04  *
+    epoch  45  train 0.1833  val RMSE 0.8702  lr 5.00e-04  *
+    epoch  47  train 0.1768  val RMSE 0.8701  lr 5.00e-04  *
+    epoch  48  train 0.1735  val RMSE 0.8687  lr 5.00e-04  *
+    epoch  50  train 0.1680  val RMSE 0.8709  lr 5.00e-04
+    epoch  55  train 0.1506  val RMSE 0.8685  lr 2.50e-04  *
+    epoch  60  train 0.1426  val RMSE 0.8700  lr 2.50e-04
+    best epoch 55 / 66 run   VAL RMSE 0.8685 MAE 0.6370 R2 0.9007   TEST RMSE 0.8793 MAE 0.6440 R2 0.8987   [333.1s]
+
+--- exp09 (stage 3) : loss = MSE ---
+    cfg: {"lr": 0.0005, "batch_size": 1024, "gmf_dim": 64, "mlp_dim": 128, "dropout": 0.2, "loss": "mse", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 200, "patience": 10}
+    epoch   0  train 4.1655  val RMSE 1.2042  lr 5.00e-04  *
+    epoch   1  train 1.5088  val RMSE 1.1303  lr 5.00e-04  *
+    epoch   2  train 1.4065  val RMSE 1.1019  lr 5.00e-04  *
+    epoch   3  train 1.3197  val RMSE 1.0683  lr 5.00e-04  *
+    epoch   4  train 1.2273  val RMSE 1.0379  lr 5.00e-04  *
+    epoch   5  train 1.1434  val RMSE 1.0107  lr 5.00e-04  *
+    epoch   6  train 1.0680  val RMSE 0.9856  lr 5.00e-04  *
+    epoch   7  train 1.0038  val RMSE 0.9706  lr 5.00e-04  *
+    epoch   8  train 0.9571  val RMSE 0.9582  lr 5.00e-04  *
+    epoch   9  train 0.9080  val RMSE 0.9494  lr 5.00e-04  *
+    epoch  10  train 0.8659  val RMSE 0.9377  lr 5.00e-04  *
+    epoch  11  train 0.8305  val RMSE 0.9276  lr 5.00e-04  *
+    epoch  12  train 0.7936  val RMSE 0.9228  lr 5.00e-04  *
+    epoch  13  train 0.7604  val RMSE 0.9144  lr 5.00e-04  *
+    epoch  14  train 0.7290  val RMSE 0.9095  lr 5.00e-04  *
+    epoch  15  train 0.7031  val RMSE 0.9047  lr 5.00e-04  *
+    epoch  16  train 0.6776  val RMSE 0.9002  lr 5.00e-04  *
+    epoch  17  train 0.6530  val RMSE 0.8964  lr 5.00e-04  *
+    epoch  18  train 0.6278  val RMSE 0.8910  lr 5.00e-04  *
+    epoch  19  train 0.6022  val RMSE 0.8891  lr 5.00e-04  *
+    epoch  20  train 0.5836  val RMSE 0.8849  lr 5.00e-04  *
+    epoch  21  train 0.5644  val RMSE 0.8811  lr 5.00e-04  *
+    epoch  22  train 0.5460  val RMSE 0.8804  lr 5.00e-04  *
+    epoch  23  train 0.5248  val RMSE 0.8798  lr 5.00e-04  *
+    epoch  24  train 0.5090  val RMSE 0.8736  lr 5.00e-04  *
+    epoch  25  train 0.4949  val RMSE 0.8733  lr 5.00e-04  *
+    epoch  26  train 0.4767  val RMSE 0.8710  lr 5.00e-04  *
+    epoch  27  train 0.4610  val RMSE 0.8681  lr 5.00e-04  *
+    epoch  29  train 0.4314  val RMSE 0.8654  lr 5.00e-04  *
+    epoch  30  train 0.4174  val RMSE 0.8661  lr 5.00e-04
+    epoch  32  train 0.3939  val RMSE 0.8630  lr 5.00e-04  *
+    epoch  40  train 0.3099  val RMSE 0.8641  lr 2.50e-04
+    best epoch 32 / 43 run   VAL RMSE 0.8630 MAE 0.6406 R2 0.9019   TEST RMSE 0.8727 MAE 0.6461 R2 0.9003   [215.3s]
+
+--- exp10 (stage 3) : no LR scheduler ---
+    cfg: {"lr": 0.0005, "batch_size": 1024, "gmf_dim": 64, "mlp_dim": 128, "dropout": 0.2, "loss": "huber", "weight_decay": 1e-05, "scheduler": false, "max_epochs": 200, "patience": 10}
+    epoch   0  train 1.0892  val RMSE 1.2379  lr 5.00e-04  *
+    epoch   1  train 0.5354  val RMSE 1.1322  lr 5.00e-04  *
+    epoch   2  train 0.5086  val RMSE 1.1083  lr 5.00e-04  *
+    epoch   3  train 0.4880  val RMSE 1.0855  lr 5.00e-04  *
+    epoch   4  train 0.4692  val RMSE 1.0666  lr 5.00e-04  *
+    epoch   5  train 0.4510  val RMSE 1.0420  lr 5.00e-04  *
+    epoch   6  train 0.4307  val RMSE 1.0199  lr 5.00e-04  *
+    epoch   7  train 0.4131  val RMSE 1.0049  lr 5.00e-04  *
+    epoch   8  train 0.3989  val RMSE 0.9838  lr 5.00e-04  *
+    epoch   9  train 0.3852  val RMSE 0.9792  lr 5.00e-04  *
+    epoch  10  train 0.3729  val RMSE 0.9676  lr 5.00e-04  *
+    epoch  11  train 0.3629  val RMSE 0.9576  lr 5.00e-04  *
+    epoch  12  train 0.3519  val RMSE 0.9493  lr 5.00e-04  *
+    epoch  13  train 0.3409  val RMSE 0.9397  lr 5.00e-04  *
+    epoch  14  train 0.3312  val RMSE 0.9352  lr 5.00e-04  *
+    epoch  15  train 0.3238  val RMSE 0.9297  lr 5.00e-04  *
+    epoch  16  train 0.3151  val RMSE 0.9217  lr 5.00e-04  *
+    epoch  17  train 0.3074  val RMSE 0.9188  lr 5.00e-04  *
+    epoch  18  train 0.2985  val RMSE 0.9112  lr 5.00e-04  *
+    epoch  19  train 0.2899  val RMSE 0.9083  lr 5.00e-04  *
+    epoch  20  train 0.2843  val RMSE 0.9042  lr 5.00e-04  *
+    epoch  21  train 0.2774  val RMSE 0.8994  lr 5.00e-04  *
+    epoch  23  train 0.2639  val RMSE 0.8959  lr 5.00e-04  *
+    epoch  24  train 0.2569  val RMSE 0.8922  lr 5.00e-04  *
+    epoch  25  train 0.2512  val RMSE 0.8871  lr 5.00e-04  *
+    epoch  26  train 0.2447  val RMSE 0.8856  lr 5.00e-04  *
+    epoch  27  train 0.2392  val RMSE 0.8817  lr 5.00e-04  *
+    epoch  29  train 0.2279  val RMSE 0.8779  lr 5.00e-04  *
+    epoch  30  train 0.2220  val RMSE 0.8776  lr 5.00e-04  *
+    epoch  31  train 0.2177  val RMSE 0.8766  lr 5.00e-04  *
+    epoch  32  train 0.2127  val RMSE 0.8723  lr 5.00e-04  *
+    epoch  34  train 0.2034  val RMSE 0.8705  lr 5.00e-04  *
+    epoch  35  train 0.1997  val RMSE 0.8697  lr 5.00e-04  *
+    epoch  36  train 0.1960  val RMSE 0.8675  lr 5.00e-04  *
+    epoch  40  train 0.1800  val RMSE 0.8672  lr 5.00e-04  *
+    epoch  42  train 0.1734  val RMSE 0.8667  lr 5.00e-04  *
+    epoch  50  train 0.1492  val RMSE 0.8716  lr 5.00e-04
+    best epoch 42 / 53 run   VAL RMSE 0.8667 MAE 0.6359 R2 0.9011   TEST RMSE 0.8787 MAE 0.6440 R2 0.8989   [260.3s]
+
+>>> stage 3 best: exp09 (loss = MSE) val RMSE 0.8630
+
+==================== FINAL ====================
+baseline exp01 val RMSE 0.8850
+best     exp09  val RMSE 0.8630  (2.49% better)
+best config: {"lr": 0.0005, "batch_size": 1024, "gmf_dim": 64, "mlp_dim": 128, "dropout": 0.2, "loss": "mse", "weight_decay": 1e-05, "scheduler": true, "max_epochs": 200, "patience": 10}
+
+wrote C:\Users\User\Desktop\DEEPLEARNING\gdsc\results_tuning\tuning_results.json
+wrote C:\Users\User\Desktop\DEEPLEARNING\gdsc\results_tuning\tuning_summary.txt

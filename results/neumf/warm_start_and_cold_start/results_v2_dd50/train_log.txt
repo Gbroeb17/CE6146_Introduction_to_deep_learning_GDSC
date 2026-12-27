@@ -1,0 +1,20 @@
+dataset: 242036 rows, 969 cell lines, 295 drugs
+provided split: 169425/36306/36305 (Stratified Random Pair Split, warm_start)
+drug side features: {'n_drugs': 295, 'n_features': 124, 'n_target_tokens': 97, 'n_pathways': 24, 'drugs_target_unknown': 39, 'drugs_target_rare_only': 74, 'drugs_pathway_unknown': 0, 'drugs_with_any_target_token': 182, 'mean_targets_per_drug': 1.0474575757980347}
+drug dropout: 0.5
+
+=== split: unseen_drug ===
+  rows train/val/test: 191187/26002/24847
+  train cells 969/969, drugs 236/295
+  test cells unseen: 0, drugs unseen: 29
+  baseline global_mean          test RMSE 2.4333  R2 -0.0864  (in-sample R2 -0.0000)
+  baseline per_drug_mean        test RMSE 2.4333  R2 -0.0864  (in-sample R2 0.7336)
+  baseline additive_cell_drug   test RMSE 2.2638  R2 0.0597  (in-sample R2 0.8297)
+  [unseen_drug] epoch   0  train 0.9670  val RMSE 2.3142  lr 1.00e-03  *
+  [unseen_drug] epoch   5  train 0.6318  val RMSE 2.4947  lr 1.00e-03
+  [unseen_drug] epoch  10  train 0.5945  val RMSE 2.4062  lr 5.00e-04
+  [unseen_drug] early stop at epoch 10 (best epoch 0, val RMSE 2.3142)
+  NeuMF_v2             test RMSE 2.3980  R2 -0.0550  (in-sample R2 0.7753)  [72s]
+
+wrote results/metrics.json and results/artifacts.npz
+wrote figures to C:\Users\User\Desktop\DEEPLEARNING\gdsc\figures_v2_dd50

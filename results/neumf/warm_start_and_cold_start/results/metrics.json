@@ -1,0 +1,284 @@
+{
+  "given_random": {
+    "metrics": {
+      "global_mean": {
+        "test": {
+          "RMSE": 2.763139568421389,
+          "MAE": 2.098030726356599,
+          "R2": -3.145013716121525e-07,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 2.763408519977433,
+          "MAE": 2.097565728959072,
+          "R2": 2.220446049250313e-16,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "per_drug_mean": {
+        "test": {
+          "RMSE": 1.4676690619188257,
+          "MAE": 1.1074909777503033,
+          "R2": 0.7178690238168517,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 1.4684639057552829,
+          "MAE": 1.110124591458813,
+          "R2": 0.7176184173797225,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "additive_cell_drug": {
+        "test": {
+          "RMSE": 1.1749669593898182,
+          "MAE": 0.8712362293179824,
+          "R2": 0.8191802764405423,
+          "Pearson_per_drug": 0.6374591498264587,
+          "Spearman_per_drug": 0.6265758748849252,
+          "n_drugs_scored": 295
+        },
+        "train_in_sample": {
+          "RMSE": 1.1625479956672264,
+          "MAE": 0.8644244955423511,
+          "R2": 0.823016981046546,
+          "Pearson_per_drug": 0.6477228372390988,
+          "Spearman_per_drug": 0.6371543596692932,
+          "n_drugs_scored": 295
+        }
+      },
+      "NeuMF": {
+        "test": {
+          "RMSE": 0.8921945420887986,
+          "MAE": 0.6558661731526665,
+          "R2": 0.8957409851743947,
+          "Pearson_per_drug": 0.7784227651815555,
+          "Spearman_per_drug": 0.7660292405631474,
+          "n_drugs_scored": 295
+        },
+        "train_in_sample": {
+          "RMSE": 0.6483501411688415,
+          "MAE": 0.464699892866562,
+          "R2": 0.9449535856344375,
+          "Pearson_per_drug": 0.8865237259466967,
+          "Spearman_per_drug": 0.8822719285850723,
+          "n_drugs_scored": 295
+        },
+        "best_epoch": 24,
+        "epochs_run": 35,
+        "train_seconds": 141.1,
+        "cold_start_imputed": {
+          "cell": [
+            0,
+            0
+          ],
+          "drug": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "sizes": {
+      "train": 169425,
+      "val": 36306,
+      "test": 36305
+    }
+  },
+  "unseen_cell": {
+    "metrics": {
+      "global_mean": {
+        "test": {
+          "RMSE": 2.7809633608796545,
+          "MAE": 2.1277974751661444,
+          "R2": -0.0020055396225819866,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 2.764071662460164,
+          "MAE": 2.099641464485969,
+          "R2": -2.4424906541753444e-15,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "per_drug_mean": {
+        "test": {
+          "RMSE": 1.5227330705573707,
+          "MAE": 1.132364910240896,
+          "R2": 0.6995811716695295,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 1.4627887058592235,
+          "MAE": 1.1060552822115446,
+          "R2": 0.7199312842674723,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "additive_cell_drug": {
+        "test": {
+          "RMSE": 1.5242383743167502,
+          "MAE": 1.1334103567573492,
+          "R2": 0.6989869176625234,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 1.1660746841182728,
+          "MAE": 0.8647978509013291,
+          "R2": 0.8220269937433475,
+          "Pearson_per_drug": 0.6419324115254089,
+          "Spearman_per_drug": 0.6349861822489367,
+          "n_drugs_scored": 295
+        }
+      },
+      "NeuMF": {
+        "test": {
+          "RMSE": 1.3868647135908903,
+          "MAE": 1.0177921014414981,
+          "R2": 0.7508001450421289,
+          "Pearson_per_drug": 0.44368876958665304,
+          "Spearman_per_drug": 0.42217124766297703,
+          "n_drugs_scored": 295
+        },
+        "train_in_sample": {
+          "RMSE": 1.0962856946450903,
+          "MAE": 0.7918888140942963,
+          "R2": 0.8426926927232066,
+          "Pearson_per_drug": 0.6827046627633653,
+          "Spearman_per_drug": 0.6799821201552739,
+          "n_drugs_scored": 295
+        },
+        "best_epoch": 1,
+        "epochs_run": 12,
+        "train_seconds": 49.3,
+        "cold_start_imputed": {
+          "cell": [
+            193,
+            1
+          ],
+          "drug": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "sizes": {
+      "train": 193022,
+      "val": 24372,
+      "test": 24642
+    }
+  },
+  "unseen_drug": {
+    "metrics": {
+      "global_mean": {
+        "test": {
+          "RMSE": 2.4333427086837878,
+          "MAE": 1.9982010388454874,
+          "R2": -0.08638233976423715,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 2.8418318781922642,
+          "MAE": 2.155978386056233,
+          "R2": -1.1102230246251565e-15,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "per_drug_mean": {
+        "test": {
+          "RMSE": 2.4333427086837878,
+          "MAE": 1.9982010388454874,
+          "R2": -0.08638233976423715,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        },
+        "train_in_sample": {
+          "RMSE": 1.4667442973966869,
+          "MAE": 1.1088522340628402,
+          "R2": 0.7336135970863445,
+          "Pearson_per_drug": NaN,
+          "Spearman_per_drug": NaN,
+          "n_drugs_scored": 0
+        }
+      },
+      "additive_cell_drug": {
+        "test": {
+          "RMSE": 2.2638392570545856,
+          "MAE": 1.8737416227127897,
+          "R2": 0.05969810106540774,
+          "Pearson_per_drug": 0.6658368589043538,
+          "Spearman_per_drug": 0.6562210149545941,
+          "n_drugs_scored": 29
+        },
+        "train_in_sample": {
+          "RMSE": 1.1729063465046723,
+          "MAE": 0.870844105505889,
+          "R2": 0.8296547965950574,
+          "Pearson_per_drug": 0.6400383312465051,
+          "Spearman_per_drug": 0.6294219437791153,
+          "n_drugs_scored": 236
+        }
+      },
+      "NeuMF": {
+        "test": {
+          "RMSE": 2.6858028505238396,
+          "MAE": 1.9844588346138117,
+          "R2": -0.3235013864089429,
+          "Pearson_per_drug": 0.702706836446918,
+          "Spearman_per_drug": 0.6922620718398511,
+          "n_drugs_scored": 29
+        },
+        "train_in_sample": {
+          "RMSE": 0.7364920865238388,
+          "MAE": 0.5296789137784182,
+          "R2": 0.932835558726468,
+          "Pearson_per_drug": 0.8544842326473417,
+          "Spearman_per_drug": 0.8503798253701607,
+          "n_drugs_scored": 236
+        },
+        "best_epoch": 15,
+        "epochs_run": 26,
+        "train_seconds": 114.0,
+        "cold_start_imputed": {
+          "cell": [
+            0,
+            0
+          ],
+          "drug": [
+            58,
+            1
+          ]
+        }
+      }
+    },
+    "sizes": {
+      "train": 191187,
+      "val": 26002,
+      "test": 24847
+    }
+  }
+}

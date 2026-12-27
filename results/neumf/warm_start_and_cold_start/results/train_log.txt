@@ -1,0 +1,74 @@
+dataset: 242036 rows, 969 cell lines, 295 drugs
+provided split: 169425/36306/36305 (Stratified Random Pair Split, warm_start)
+
+=== split: given_random ===
+  rows train/val/test: 169425/36306/36305
+  train cells 969/969, drugs 295/295
+  test cells unseen: 0, drugs unseen: 0
+  baseline global_mean          test RMSE 2.7631  R2 -0.0000  (in-sample R2 0.0000)
+  baseline per_drug_mean        test RMSE 1.4677  R2 0.7179  (in-sample R2 0.7176)
+  baseline additive_cell_drug   test RMSE 1.1750  R2 0.8192  (in-sample R2 0.8230)
+  [given_random] epoch   0  train 0.8569  val RMSE 1.1582  lr 1.00e-03  *
+  [given_random] epoch   1  train 0.5231  val RMSE 1.1178  lr 1.00e-03  *
+  [given_random] epoch   2  train 0.4926  val RMSE 1.0803  lr 1.00e-03  *
+  [given_random] epoch   3  train 0.4613  val RMSE 1.0481  lr 1.00e-03  *
+  [given_random] epoch   4  train 0.4309  val RMSE 1.0201  lr 1.00e-03  *
+  [given_random] epoch   5  train 0.4066  val RMSE 0.9934  lr 1.00e-03  *
+  [given_random] epoch   6  train 0.3860  val RMSE 0.9759  lr 1.00e-03  *
+  [given_random] epoch   7  train 0.3687  val RMSE 0.9618  lr 1.00e-03  *
+  [given_random] epoch   8  train 0.3519  val RMSE 0.9506  lr 1.00e-03  *
+  [given_random] epoch   9  train 0.3374  val RMSE 0.9396  lr 1.00e-03  *
+  [given_random] epoch  10  train 0.3231  val RMSE 0.9333  lr 1.00e-03  *
+  [given_random] epoch  11  train 0.3109  val RMSE 0.9209  lr 1.00e-03  *
+  [given_random] epoch  12  train 0.2990  val RMSE 0.9171  lr 1.00e-03  *
+  [given_random] epoch  13  train 0.2886  val RMSE 0.9074  lr 1.00e-03  *
+  [given_random] epoch  14  train 0.2775  val RMSE 0.9064  lr 1.00e-03  *
+  [given_random] epoch  15  train 0.2692  val RMSE 0.8974  lr 1.00e-03  *
+  [given_random] epoch  16  train 0.2588  val RMSE 0.8967  lr 1.00e-03  *
+  [given_random] epoch  17  train 0.2495  val RMSE 0.8940  lr 1.00e-03  *
+  [given_random] epoch  18  train 0.2429  val RMSE 0.8892  lr 1.00e-03  *
+  [given_random] epoch  19  train 0.2353  val RMSE 0.8877  lr 1.00e-03  *
+  [given_random] epoch  20  train 0.2282  val RMSE 0.8851  lr 1.00e-03  *
+  [given_random] epoch  24  train 0.2082  val RMSE 0.8850  lr 1.00e-03  *
+  [given_random] epoch  25  train 0.2045  val RMSE 0.8882  lr 1.00e-03
+  [given_random] epoch  30  train 0.1873  val RMSE 0.8918  lr 5.00e-04
+  [given_random] early stop at epoch 34 (best epoch 24, val RMSE 0.8850)
+  NeuMF                test RMSE 0.8922  R2 0.8957  (in-sample R2 0.9450)  [141s]
+
+=== split: unseen_cell ===
+  rows train/val/test: 193022/24372/24642
+  train cells 775/969, drugs 295/295
+  test cells unseen: 97, drugs unseen: 0
+  baseline global_mean          test RMSE 2.7810  R2 -0.0020  (in-sample R2 -0.0000)
+  baseline per_drug_mean        test RMSE 1.5227  R2 0.6996  (in-sample R2 0.7199)
+  baseline additive_cell_drug   test RMSE 1.5242  R2 0.6990  (in-sample R2 0.8220)
+  [unseen_cell] epoch   0  train 0.8112  val RMSE 1.4626  lr 1.00e-03  *
+  [unseen_cell] epoch   1  train 0.5144  val RMSE 1.4595  lr 1.00e-03  *
+  [unseen_cell] epoch   5  train 0.3956  val RMSE 1.4767  lr 1.00e-03
+  [unseen_cell] epoch  10  train 0.3205  val RMSE 1.5104  lr 5.00e-04
+  [unseen_cell] early stop at epoch 11 (best epoch 1, val RMSE 1.4595)
+  NeuMF                test RMSE 1.3869  R2 0.7508  (in-sample R2 0.8427)  [49s]
+
+=== split: unseen_drug ===
+  rows train/val/test: 191187/26002/24847
+  train cells 969/969, drugs 236/295
+  test cells unseen: 0, drugs unseen: 29
+  baseline global_mean          test RMSE 2.4333  R2 -0.0864  (in-sample R2 -0.0000)
+  baseline per_drug_mean        test RMSE 2.4333  R2 -0.0864  (in-sample R2 0.7336)
+  baseline additive_cell_drug   test RMSE 2.2638  R2 0.0597  (in-sample R2 0.8297)
+  [unseen_drug] epoch   0  train 0.8378  val RMSE 2.2754  lr 1.00e-03  *
+  [unseen_drug] epoch   1  train 0.5200  val RMSE 2.2746  lr 1.00e-03  *
+  [unseen_drug] epoch   2  train 0.4830  val RMSE 2.2688  lr 1.00e-03  *
+  [unseen_drug] epoch   5  train 0.3979  val RMSE 2.2697  lr 1.00e-03
+  [unseen_drug] epoch   6  train 0.3795  val RMSE 2.2665  lr 1.00e-03  *
+  [unseen_drug] epoch   8  train 0.3443  val RMSE 2.2639  lr 1.00e-03  *
+  [unseen_drug] epoch   9  train 0.3293  val RMSE 2.2597  lr 1.00e-03  *
+  [unseen_drug] epoch  10  train 0.3141  val RMSE 2.2603  lr 1.00e-03
+  [unseen_drug] epoch  15  train 0.2623  val RMSE 2.2584  lr 1.00e-03  *
+  [unseen_drug] epoch  20  train 0.2266  val RMSE 2.2614  lr 1.00e-03
+  [unseen_drug] epoch  25  train 0.1995  val RMSE 2.2634  lr 5.00e-04
+  [unseen_drug] early stop at epoch 25 (best epoch 15, val RMSE 2.2584)
+  NeuMF                test RMSE 2.6858  R2 -0.3235  (in-sample R2 0.9328)  [114s]
+
+wrote results/metrics.json and results/artifacts.npz
+wrote figures to C:\Users\User\Desktop\DEEPLEARNING\gdsc\figures

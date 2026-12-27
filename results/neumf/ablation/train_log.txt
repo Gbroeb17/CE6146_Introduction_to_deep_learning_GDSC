@@ -1,0 +1,86 @@
+dataset: 242036 rows, 969 cell lines, 295 drugs
+branch ablation, variants: ['bias', 'bias+GMF', 'bias+MLP', 'full']
+splits: ['given_random', 'unseen_cell']  (unseen_drug excluded)
+
+=== split: given_random ===
+  rows train/val/test: 169425/36306/36305
+  baseline global_mean          test RMSE 2.7631  R2 -0.0000
+  baseline per_drug_mean        test RMSE 1.4677  R2 0.7179
+  baseline additive_cell_drug   test RMSE 1.1750  R2 0.8192
+    [bias] epoch   0  train 1.6054  val RMSE 2.6588  lr 1.00e-03
+    [bias] epoch  10  train 0.9500  val RMSE 1.9243  lr 1.00e-03
+    [bias] epoch  20  train 0.6869  val RMSE 1.5149  lr 1.00e-03
+    [bias] epoch  30  train 0.5701  val RMSE 1.2936  lr 1.00e-03
+    [bias] epoch  40  train 0.5125  val RMSE 1.1960  lr 1.00e-03
+    [bias] epoch  50  train 0.4909  val RMSE 1.1699  lr 1.00e-03
+    [bias] epoch  60  train 0.4881  val RMSE 1.1681  lr 1.00e-03
+    [bias] stopped at epoch 67 (best epoch 57, val RMSE 1.1680)
+  bias       test RMSE 1.1828  R2 0.8168  Pearson/drug 0.6384  (1,264 params, 248s)
+    [bias+GMF] epoch   0  train 1.5743  val RMSE 2.5229  lr 1.00e-03
+    [bias+GMF] epoch  10  train 0.4449  val RMSE 1.1100  lr 1.00e-03
+    [bias+GMF] epoch  20  train 0.4265  val RMSE 1.0843  lr 1.00e-03
+    [bias+GMF] epoch  30  train 0.3522  val RMSE 0.9866  lr 1.00e-03
+    [bias+GMF] epoch  40  train 0.2844  val RMSE 0.9170  lr 1.00e-03
+    [bias+GMF] epoch  50  train 0.2387  val RMSE 0.8843  lr 1.00e-03
+    [bias+GMF] epoch  60  train 0.2097  val RMSE 0.8760  lr 1.00e-03
+    [bias+GMF] stopped at epoch 66 (best epoch 56, val RMSE 0.8757)
+  bias+GMF   test RMSE 0.8857  R2 0.8972  Pearson/drug 0.7836  (41,745 params, 278s)
+    [bias+MLP] epoch   0  train 0.7888  val RMSE 1.1556  lr 1.00e-03
+    [bias+MLP] epoch  10  train 0.4087  val RMSE 1.0035  lr 1.00e-03
+    [bias+MLP] epoch  20  train 0.3508  val RMSE 0.9830  lr 1.00e-03
+    [bias+MLP] epoch  30  train 0.3219  val RMSE 0.9792  lr 1.00e-03
+    [bias+MLP] epoch  40  train 0.2952  val RMSE 0.9730  lr 5.00e-04
+    [bias+MLP] epoch  50  train 0.2812  val RMSE 0.9667  lr 2.50e-04
+    [bias+MLP] stopped at epoch 52 (best epoch 42, val RMSE 0.9626)
+  bias+MLP   test RMSE 0.9728  R2 0.8761  Pearson/drug 0.7555  (93,233 params, 271s)
+    [full] epoch   0  train 0.8407  val RMSE 1.1595  lr 1.00e-03
+    [full] epoch  10  train 0.3213  val RMSE 0.9253  lr 1.00e-03
+    [full] epoch  20  train 0.2326  val RMSE 0.8807  lr 1.00e-03
+    [full] epoch  30  train 0.1909  val RMSE 0.8812  lr 1.00e-03
+    [full] stopped at epoch 36 (best epoch 26, val RMSE 0.8769)
+  full       test RMSE 0.8883  R2 0.8966  Pearson/drug 0.7798  (133,713 params, 200s)
+
+=== split: unseen_cell ===
+  rows train/val/test: 193022/24372/24642
+  baseline global_mean          test RMSE 2.7810  R2 -0.0020
+  baseline per_drug_mean        test RMSE 1.5227  R2 0.6996
+  baseline additive_cell_drug   test RMSE 1.5242  R2 0.6990
+    [bias] epoch   0  train 1.6003  val RMSE 2.6341  lr 1.00e-03
+    [bias] epoch  10  train 0.8905  val RMSE 1.9633  lr 1.00e-03
+    [bias] epoch  20  train 0.6450  val RMSE 1.6490  lr 1.00e-03
+    [bias] epoch  30  train 0.5411  val RMSE 1.5036  lr 1.00e-03
+    [bias] epoch  40  train 0.4975  val RMSE 1.4574  lr 1.00e-03
+    [bias] epoch  50  train 0.4883  val RMSE 1.4526  lr 1.00e-03
+    [bias] stopped at epoch 58 (best epoch 48, val RMSE 1.4525)
+  bias       test RMSE 1.4072  R2 0.7434  Pearson/drug 0.4237  (1,264 params, 255s)
+    [bias+GMF] epoch   0  train 1.5457  val RMSE 2.6315  lr 1.00e-03
+    [bias+GMF] epoch  10  train 0.4433  val RMSE 2.5837  lr 5.00e-04
+    [bias+GMF] stopped at epoch 12 (best epoch 2, val RMSE 2.5820)
+  bias+GMF   test RMSE 1.4957  R2 0.7101  Pearson/drug 0.3438  (41,745 params, 60s)
+    [bias+MLP] epoch   0  train 0.7585  val RMSE 1.4670  lr 1.00e-03
+    [bias+MLP] epoch  10  train 0.3972  val RMSE 1.4852  lr 5.00e-04
+    [bias+MLP] stopped at epoch 10 (best epoch 0, val RMSE 1.4670)
+  bias+MLP   test RMSE 1.4050  R2 0.7442  Pearson/drug 0.4240  (93,233 params, 67s)
+    [full] epoch   0  train 0.8045  val RMSE 1.4605  lr 1.00e-03
+    [full] epoch  10  train 0.3163  val RMSE 1.5043  lr 5.00e-04
+    [full] stopped at epoch 12 (best epoch 2, val RMSE 1.4575)
+  full       test RMSE 1.3757  R2 0.7548  Pearson/drug 0.4503  (133,713 params, 83s)
+
+wrote C:\Users\User\Desktop\DEEPLEARNING\gdsc\results_ablation\metrics.json
+
+=== summary (test set) ===
+
+given_random
+  variant          RMSE      MAE       R2  Pear/drug     params
+  bias           1.1828   0.8607   0.8168     0.6384      1,264
+  bias+GMF       0.8857   0.6431   0.8972     0.7836     41,745
+  bias+MLP       0.9728   0.7255   0.8761     0.7555     93,233
+  full           0.8883   0.6501   0.8966     0.7798    133,713
+
+unseen_cell
+  variant          RMSE      MAE       R2  Pear/drug     params
+  bias           1.4072   1.0349   0.7434     0.4237      1,264
+  bias+GMF       1.4957   1.0971   0.7101     0.3438     41,745
+  bias+MLP       1.4050   1.0336   0.7442     0.4240     93,233
+  full           1.3757   1.0129   0.7548     0.4503    133,713
+wrote C:\Users\User\Desktop\DEEPLEARNING\gdsc\figures_ablation\ablation_branches.png

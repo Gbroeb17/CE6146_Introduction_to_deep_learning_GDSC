@@ -1,0 +1,87 @@
+dataset: 242036 rows, 969 cell lines, 295 drugs
+provided split: 169425/36306/36305 (Stratified Random Pair Split, warm_start)
+drug side features: {'n_drugs': 295, 'n_features': 124, 'n_target_tokens': 97, 'n_pathways': 24, 'drugs_target_unknown': 39, 'drugs_target_rare_only': 74, 'drugs_pathway_unknown': 0, 'drugs_with_any_target_token': 182, 'mean_targets_per_drug': 1.0474575757980347}
+drug dropout: 0.0
+
+=== split: given_random ===
+  rows train/val/test: 169425/36306/36305
+  train cells 969/969, drugs 295/295
+  test cells unseen: 0, drugs unseen: 0
+  baseline global_mean          test RMSE 2.7631  R2 -0.0000  (in-sample R2 0.0000)
+  baseline per_drug_mean        test RMSE 1.4677  R2 0.7179  (in-sample R2 0.7176)
+  baseline additive_cell_drug   test RMSE 1.1750  R2 0.8192  (in-sample R2 0.8230)
+  [given_random] epoch   0  train 0.8062  val RMSE 1.1548  lr 1.00e-03  *
+  [given_random] epoch   1  train 0.5147  val RMSE 1.1219  lr 1.00e-03  *
+  [given_random] epoch   2  train 0.4889  val RMSE 1.0957  lr 1.00e-03  *
+  [given_random] epoch   3  train 0.4708  val RMSE 1.0772  lr 1.00e-03  *
+  [given_random] epoch   4  train 0.4543  val RMSE 1.0656  lr 1.00e-03  *
+  [given_random] epoch   5  train 0.4376  val RMSE 1.0369  lr 1.00e-03  *
+  [given_random] epoch   6  train 0.4236  val RMSE 1.0319  lr 1.00e-03  *
+  [given_random] epoch   7  train 0.4133  val RMSE 1.0181  lr 1.00e-03  *
+  [given_random] epoch   8  train 0.4042  val RMSE 1.0047  lr 1.00e-03  *
+  [given_random] epoch   9  train 0.3953  val RMSE 1.0001  lr 1.00e-03  *
+  [given_random] epoch  10  train 0.3887  val RMSE 0.9907  lr 1.00e-03  *
+  [given_random] epoch  11  train 0.3795  val RMSE 0.9853  lr 1.00e-03  *
+  [given_random] epoch  12  train 0.3740  val RMSE 0.9845  lr 1.00e-03  *
+  [given_random] epoch  13  train 0.3676  val RMSE 0.9714  lr 1.00e-03  *
+  [given_random] epoch  14  train 0.3611  val RMSE 0.9698  lr 1.00e-03  *
+  [given_random] epoch  15  train 0.3577  val RMSE 0.9627  lr 1.00e-03  *
+  [given_random] epoch  17  train 0.3463  val RMSE 0.9569  lr 1.00e-03  *
+  [given_random] epoch  18  train 0.3422  val RMSE 0.9501  lr 1.00e-03  *
+  [given_random] epoch  19  train 0.3375  val RMSE 0.9499  lr 1.00e-03  *
+  [given_random] epoch  20  train 0.3330  val RMSE 0.9494  lr 1.00e-03  *
+  [given_random] epoch  21  train 0.3296  val RMSE 0.9427  lr 1.00e-03  *
+  [given_random] epoch  22  train 0.3253  val RMSE 0.9385  lr 1.00e-03  *
+  [given_random] epoch  23  train 0.3215  val RMSE 0.9379  lr 1.00e-03  *
+  [given_random] epoch  24  train 0.3186  val RMSE 0.9360  lr 1.00e-03  *
+  [given_random] epoch  25  train 0.3135  val RMSE 0.9326  lr 1.00e-03  *
+  [given_random] epoch  26  train 0.3095  val RMSE 0.9279  lr 1.00e-03  *
+  [given_random] epoch  28  train 0.3015  val RMSE 0.9276  lr 1.00e-03  *
+  [given_random] epoch  29  train 0.2977  val RMSE 0.9234  lr 1.00e-03  *
+  [given_random] epoch  30  train 0.2915  val RMSE 0.9208  lr 1.00e-03  *
+  [given_random] epoch  31  train 0.2871  val RMSE 0.9173  lr 1.00e-03  *
+  [given_random] epoch  32  train 0.2818  val RMSE 0.9133  lr 1.00e-03  *
+  [given_random] epoch  33  train 0.2755  val RMSE 0.9104  lr 1.00e-03  *
+  [given_random] epoch  34  train 0.2714  val RMSE 0.9057  lr 1.00e-03  *
+  [given_random] epoch  35  train 0.2654  val RMSE 0.9073  lr 1.00e-03
+  [given_random] epoch  36  train 0.2601  val RMSE 0.9010  lr 1.00e-03  *
+  [given_random] epoch  37  train 0.2551  val RMSE 0.9005  lr 1.00e-03  *
+  [given_random] epoch  38  train 0.2505  val RMSE 0.9002  lr 1.00e-03  *
+  [given_random] epoch  39  train 0.2452  val RMSE 0.8998  lr 1.00e-03  *
+  [given_random] epoch  40  train 0.2411  val RMSE 0.8954  lr 1.00e-03  *
+  [given_random] epoch  41  train 0.2364  val RMSE 0.8943  lr 1.00e-03  *
+  [given_random] epoch  42  train 0.2332  val RMSE 0.8933  lr 1.00e-03  *
+  [given_random] epoch  45  train 0.2224  val RMSE 0.8922  lr 1.00e-03  *
+  [given_random] epoch  46  train 0.2190  val RMSE 0.8910  lr 1.00e-03  *
+  [given_random] epoch  48  train 0.2121  val RMSE 0.8909  lr 1.00e-03  *
+  [given_random] epoch  50  train 0.2062  val RMSE 0.8929  lr 1.00e-03
+  [given_random] epoch  51  train 0.2038  val RMSE 0.8906  lr 1.00e-03  *
+  [given_random] epoch  55  train 0.1929  val RMSE 0.8952  lr 1.00e-03
+  [given_random] epoch  60  train 0.1748  val RMSE 0.8921  lr 5.00e-04
+  [given_random] early stop at epoch 61 (best epoch 51, val RMSE 0.8906)
+  NeuMF_v2             test RMSE 0.9032  R2 0.8932  (in-sample R2 0.9524)  [387s]
+
+=== split: unseen_drug ===
+  rows train/val/test: 191187/26002/24847
+  train cells 969/969, drugs 236/295
+  test cells unseen: 0, drugs unseen: 29
+  baseline global_mean          test RMSE 2.4333  R2 -0.0864  (in-sample R2 -0.0000)
+  baseline per_drug_mean        test RMSE 2.4333  R2 -0.0864  (in-sample R2 0.7336)
+  baseline additive_cell_drug   test RMSE 2.2638  R2 0.0597  (in-sample R2 0.8297)
+  [unseen_drug] epoch   0  train 0.7933  val RMSE 2.1976  lr 1.00e-03  *
+  [unseen_drug] epoch   1  train 0.5116  val RMSE 2.1565  lr 1.00e-03  *
+  [unseen_drug] epoch   2  train 0.4846  val RMSE 2.1532  lr 1.00e-03  *
+  [unseen_drug] epoch   4  train 0.4462  val RMSE 2.1051  lr 1.00e-03  *
+  [unseen_drug] epoch   5  train 0.4269  val RMSE 2.1374  lr 1.00e-03
+  [unseen_drug] epoch   6  train 0.4138  val RMSE 2.0968  lr 1.00e-03  *
+  [unseen_drug] epoch   7  train 0.4015  val RMSE 2.0889  lr 1.00e-03  *
+  [unseen_drug] epoch   9  train 0.3844  val RMSE 2.0764  lr 1.00e-03  *
+  [unseen_drug] epoch  10  train 0.3748  val RMSE 2.0771  lr 1.00e-03
+  [unseen_drug] epoch  14  train 0.3510  val RMSE 2.0572  lr 1.00e-03  *
+  [unseen_drug] epoch  15  train 0.3451  val RMSE 2.1209  lr 1.00e-03
+  [unseen_drug] epoch  20  train 0.3237  val RMSE 2.1215  lr 5.00e-04
+  [unseen_drug] early stop at epoch 24 (best epoch 14, val RMSE 2.0572)
+  NeuMF_v2             test RMSE 2.3461  R2 -0.0098  (in-sample R2 0.9072)  [168s]
+
+wrote results/metrics.json and results/artifacts.npz
+wrote figures to C:\Users\User\Desktop\DEEPLEARNING\gdsc\figures_v2_dd00

@@ -1,0 +1,31 @@
+NeuMF hyperparameter tuning - warm start split (given_random), seed 42
+Selection metric: validation RMSE at best epoch
+
+   exp stage  changed                             valRMSE  valMAE   valR2  testRMSE  testMAE  testR2 bestEp epochs    secs
+ exp01     1  baseline (lr 1e-3, batch 1024)       0.8850  0.6511  0.8969    0.8922   0.6559  0.8957     24     35   123.2
+ exp02     1  lr 5e-4                              0.8813  0.6462  0.8977    0.8894   0.6511  0.8964     52     63   310.4
+ exp03     1  lr 2e-3                              0.8877  0.6531  0.8962    0.8959   0.6586  0.8949     13     24   113.6
+ exp04     1  batch 512                            0.8838  0.6489  0.8971    0.8944   0.6550  0.8952     17     28   134.9
+ exp05     2  GMF 16 / MLP 32                      0.9092  0.6732  0.8911    0.9153   0.6775  0.8903     81     92   409.8
+ exp06     2  GMF 64 / MLP 128                     0.8667  0.6359  0.9011    0.8787   0.6440  0.8989     42     53   264.7
+ exp07     3  dropout 0.1                          0.8750  0.6436  0.8992    0.8843   0.6497  0.8976     42     53   267.5
+ exp08     3  dropout 0.3                          0.8685  0.6370  0.9007    0.8793   0.6440  0.8987     55     66   333.1
+ exp09     3  loss = MSE                           0.8630  0.6406  0.9019    0.8727   0.6461  0.9003     32     43   215.3
+ exp10     3  no LR scheduler                      0.8667  0.6359  0.9011    0.8787   0.6440  0.8989     42     53   260.3
+
+best so far: exp09 (loss = MSE) val RMSE 0.8630
+improvement over exp01 (0.8850): 2.49%
+
+best config:
+{
+  "lr": 0.0005,
+  "batch_size": 1024,
+  "gmf_dim": 64,
+  "mlp_dim": 128,
+  "dropout": 0.2,
+  "loss": "mse",
+  "weight_decay": 1e-05,
+  "scheduler": true,
+  "max_epochs": 200,
+  "patience": 10
+}
